@@ -337,13 +337,7 @@ module.exports = {
                         }
                     },
                     `gatsby-remark-prismjs-copy-button`, // The copy button plugin first
-                    {
-                        resolve: `gatsby-remark-highlight-code`,
-                        options: {
-                            terminal: "carbon",
-                            editable: true
-                        },
-                    },
+                    
                     {
                         resolve: `gatsby-remark-prismjs`,
                         options: {
