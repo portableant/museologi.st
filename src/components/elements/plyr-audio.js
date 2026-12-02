@@ -4,7 +4,9 @@ import {Container, Row, Col} from "react-bootstrap";
 
 // Lazy
 const Plyr = React.lazy(() =>
-    import("plyr-react")
+    import("plyr-react").then((mod) => ({
+        default: mod.default || mod.Plyr || mod,
+    }))
 )
 
 function PlyrAudio({audio = []}) {

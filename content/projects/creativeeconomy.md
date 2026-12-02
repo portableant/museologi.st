@@ -42,148 +42,148 @@ status: active
 project_website: https://creative-economy.fitzmuseum.cam.ac.uk
 audio:
   - title: 1 - Mr Pinchy
-    location:  /audio/mrPinchy.wav
-    type: audio/wav
+    location:  /audio/mrPinchy.mp3
+    type: audio/mp3
     author: Abi Glen
     project: MIAB - Feast and Fast
   - title: "2 - Hares Roasting A Hunter: Narrative"
-    location:  /audio/haresRoasting.wav
-    type: audio/wav
+    location:  /audio/haresRoasting.mp3
+    type: audio/mp3
     author: Abi Glen
     project: MIAB - Feast and Fast
   - title: "3 - Hares Roasting A Hunter"
-    location:  /audio/haresRoastingStory.wav
-    type: audio/wav  
+    location:  /audio/haresRoastingStory.mp3
+    type: audio/mp3  
     author: Abi Glen
     project: MIAB - Feast and Fast
   - title: "4 - Fat Kitchen"
-    location:  /audio/fatKitchen.wav
-    type: audio/wav  
+    location:  /audio/fatKitchen.mp3
+    type: audio/mp3  
     author: Abi Glen
     project: 5 - MIAB - Feast and Fast
   - title: "Thin Kitchen"
-    location:  /audio/thinKitchen.wav
-    type: audio/wav  
+    location:  /audio/thinKitchen.mp3
+    type: audio/mp3  
     author: Abi Glen
     project: MIAB - Feast and Fast
   - title: 1 - Winifred Lamb Introduction
-    location:  /audio/1_Winifred_Lamb_Introduction.wav
-    type: audio/wav
+    location:  /audio/1_Winifred_Lamb_Introduction.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 2 - Dear Colleague
-    location:  /audio/2_Dear_Colleague.wav
-    type: audio/wav
+    location:  /audio/2_Dear_Colleague.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 3 - Like Frogs
-    location: /audio/3_Like_frogs.wav
-    type: audio/wav
+    location: /audio/3_Like_frogs.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 4 - Islands are key
-    location: /audio/4_Islands_Are_Key.wav
-    type: audio/wav
+    location: /audio/4_Islands_Are_Key.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 5 - Lamb Excavating
-    location: /audio/5_Lamb_Excavating.wav
-    type: audio/wav
+    location: /audio/5_Lamb_Excavating.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 6 -The Islands of Thermi
-    location: /audio/6_The_Islands_Of_thermi.wav
-    type: audio/wav
+    location: /audio/6_The_Islands_Of_thermi.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 7 - The discovery of Thermi
-    location: /audio/7_Discovery_of_thermi.wav
-    type: audio/wav
+    location: /audio/7_Discovery_of_thermi.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 8 - A plan of Thermi
-    location: /audio/8_A_plan_Of_Thermi.wav
-    type: audio/wav
+    location: /audio/8_A_plan_Of_Thermi.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 9 - The Lamb redisplay
-    location: /audio/9_Lamb_redisplay.wav
-    type: audio/wav
+    location: /audio/9_Lamb_redisplay.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 10 - The Lamb poem
-    location: /audio/10_Lamb_poem.wav
-    type: audio/wav
+    location: /audio/10_Lamb_poem.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 11 - A poem about the hills of Greece
-    location: /audio/11_A_Poem_about_the_Hills_of_Greece.wav
-    type: audio/wav
+    location: /audio/11_A_Poem_about_the_Hills_of_Greece.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 12 - Terracotta Boat
-    location: /audio/12_Terracotta_boat.wav
-    type: audio/wav
+    location: /audio/12_Terracotta_boat.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 13 - Limestone male statue
-    location: /audio/13_Limestone_Male_Statue.wav
-    type: audio/wav
+    location: /audio/13_Limestone_Male_Statue.mp3
+    type: audio/mp3
     author: Jennifer Wexler 
     project: MIAB - Travelling Objects
   - title: 14 - Syrian Horse
-    location: /audio/14_Syrian_Horse.wav
-    type: audio/wav
+    location: /audio/14_Syrian_Horse.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 15 - Skyphos cup
-    location: /audio/15_Skyphos_cup.wav
-    type: audio/wav
+    location: /audio/15_Skyphos_cup.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 16 - Minoan Double Axe
-    location: /audio/16_Minoan_double_axe.wav
-    type: audio/wav
+    location: /audio/16_Minoan_double_axe.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 17 - Dolphin Stone
-    location: /audio/17_Dolphin_Stone.wav
-    type: audio/wav
+    location: /audio/17_Dolphin_Stone.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 18 - Charming Octopus Pot
-    location: /audio/19_CharmingOctopusPot.wav
-    type: audio/wav
+    location: /audio/19_CharmingOctopusPot.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 19 - The Fitzwilliam Goddess
-    location: /audio/20_TheFitzwilliamGoddess.wav
-    type: audio/wav
+    location: /audio/20_TheFitzwilliamGoddess.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 20 - Male Worshipper Figurine
-    location: /audio/21_MaleWorshipperFigurine.wav
-    type: audio/wav
+    location: /audio/21_MaleWorshipperFigurine.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 21 - Portrait of Winifred Lamb
-    location: /audio/21_PortraitOfWinifredLamb.wav
-    type: audio/wav
+    location: /audio/21_PortraitOfWinifredLamb.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 22 - Lost at Sea (part 1)
-    location: /audio/23_LostatSea1.wav
-    type: audio/wav
+    location: /audio/23_LostatSea1.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 23 - Lost at Sea (part 2)
-    location: /audio/24_LostatSea2.wav
-    type: audio/wav
+    location: /audio/24_LostatSea2.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
   - title: 24 - What do you think?
-    location: /audio/25_Whatdoyouthink.wav
-    type: audio/wav
+    location: /audio/25_Whatdoyouthink.mp3
+    type: audio/mp3
     author: Jennifer Wexler
     project: MIAB - Travelling Objects
 publications:  
