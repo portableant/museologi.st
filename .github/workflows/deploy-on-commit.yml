@@ -32,9 +32,18 @@ jobs:
           cache: 'npm'
 
       - name: Install dependencies
-        run: rm -rf /home/runner/.npm/_cacache/tmp/git-clone* && npm ci
-        env:
-          HUSKY: 0
+        run: |
+          npm ci --ignore-scripts
+          npm rebuild sharp
+
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
 
       - name: Build Gatsby site
         run: npm run build
