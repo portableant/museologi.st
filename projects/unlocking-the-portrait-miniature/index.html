@@ -188,80 +188,78 @@ ruler to measure the object.</p>
             </div>
           </div>
           
-<deckgo-highlight-code language="json" terminal="carbon" editable="true"  >
-          <code slot="code">{
-  &quot;@context&quot;: &quot;https://iiif.io/api/image/3/context.json&quot;,
-  &quot;id&quot;: &quot;https://iiif.fitz.ms/iiif/3/037b074e-f999-47a7-9a54-80622ff15b6f.tif&quot;,
-  &quot;type&quot;: &quot;ImageService3&quot;,
-  &quot;protocol&quot;: &quot;https://iiif.io/api/image&quot;,
-  &quot;profile&quot;: &quot;level2&quot;,
-  &quot;width&quot;: 2560,
-  &quot;height&quot;: 1920,
-  &quot;maxArea&quot;: 4915200,
-  &quot;sizes&quot;: [
-    {
-      &quot;width&quot;: 160,
-      &quot;height&quot;: 120
-    },
-    {
-      &quot;width&quot;: 320,
-      &quot;height&quot;: 240
-    },
-    {
-      &quot;width&quot;: 640,
-      &quot;height&quot;: 480
-    },
-    {
-      &quot;width&quot;: 1280,
-      &quot;height&quot;: 960
-    },
-    {
-      &quot;width&quot;: 2560,
-      &quot;height&quot;: 1920
-    }
-  ],
-  &quot;tiles&quot;: [
-    {
-      &quot;width&quot;: 256,
-      &quot;height&quot;: 256,
-      &quot;scaleFactors&quot;: [
-        1,
-        2,
-        4,
-        8,
-        16
-      ]
-    }
-  ],
-  &quot;extraQualities&quot;: [
-    &quot;bitonal&quot;,
-    &quot;color&quot;,
-    &quot;gray&quot;
-  ],
-  &quot;extraFormats&quot;: [
-    &quot;tif&quot;,
-    &quot;gif&quot;
-  ],
-  &quot;extraFeatures&quot;: [
-    &quot;baseUriRedirect&quot;,
-    &quot;canonicalLinkHeader&quot;,
-    &quot;cors&quot;,
-    &quot;jsonldMediaType&quot;,
-    &quot;mirroring&quot;,
-    &quot;profileLinkHeader&quot;,
-    &quot;regionByPct&quot;,
-    &quot;regionByPx&quot;,
-    &quot;regionSquare&quot;,
-    &quot;rotationArbitrary&quot;,
-    &quot;rotationBy90s&quot;,
-    &quot;sizeByConfinedWh&quot;,
-    &quot;sizeByH&quot;,
-    &quot;sizeByPct&quot;,
-    &quot;sizeByW&quot;,
-    &quot;sizeByWh&quot;
-  ]
-}</code>
-        </deckgo-highlight-code>
+<div class="gatsby-highlight" data-language="json"><pre class="language-json"><code class="language-json"><span class="token punctuation">{</span>
+  <span class="token property">"@context"</span><span class="token operator">:</span> <span class="token string">"https://iiif.io/api/image/3/context.json"</span><span class="token punctuation">,</span>
+  <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://iiif.fitz.ms/iiif/3/037b074e-f999-47a7-9a54-80622ff15b6f.tif"</span><span class="token punctuation">,</span>
+  <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"ImageService3"</span><span class="token punctuation">,</span>
+  <span class="token property">"protocol"</span><span class="token operator">:</span> <span class="token string">"https://iiif.io/api/image"</span><span class="token punctuation">,</span>
+  <span class="token property">"profile"</span><span class="token operator">:</span> <span class="token string">"level2"</span><span class="token punctuation">,</span>
+  <span class="token property">"width"</span><span class="token operator">:</span> <span class="token number">2560</span><span class="token punctuation">,</span>
+  <span class="token property">"height"</span><span class="token operator">:</span> <span class="token number">1920</span><span class="token punctuation">,</span>
+  <span class="token property">"maxArea"</span><span class="token operator">:</span> <span class="token number">4915200</span><span class="token punctuation">,</span>
+  <span class="token property">"sizes"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+    <span class="token punctuation">{</span>
+      <span class="token property">"width"</span><span class="token operator">:</span> <span class="token number">160</span><span class="token punctuation">,</span>
+      <span class="token property">"height"</span><span class="token operator">:</span> <span class="token number">120</span>
+    <span class="token punctuation">}</span><span class="token punctuation">,</span>
+    <span class="token punctuation">{</span>
+      <span class="token property">"width"</span><span class="token operator">:</span> <span class="token number">320</span><span class="token punctuation">,</span>
+      <span class="token property">"height"</span><span class="token operator">:</span> <span class="token number">240</span>
+    <span class="token punctuation">}</span><span class="token punctuation">,</span>
+    <span class="token punctuation">{</span>
+      <span class="token property">"width"</span><span class="token operator">:</span> <span class="token number">640</span><span class="token punctuation">,</span>
+      <span class="token property">"height"</span><span class="token operator">:</span> <span class="token number">480</span>
+    <span class="token punctuation">}</span><span class="token punctuation">,</span>
+    <span class="token punctuation">{</span>
+      <span class="token property">"width"</span><span class="token operator">:</span> <span class="token number">1280</span><span class="token punctuation">,</span>
+      <span class="token property">"height"</span><span class="token operator">:</span> <span class="token number">960</span>
+    <span class="token punctuation">}</span><span class="token punctuation">,</span>
+    <span class="token punctuation">{</span>
+      <span class="token property">"width"</span><span class="token operator">:</span> <span class="token number">2560</span><span class="token punctuation">,</span>
+      <span class="token property">"height"</span><span class="token operator">:</span> <span class="token number">1920</span>
+    <span class="token punctuation">}</span>
+  <span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"tiles"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+    <span class="token punctuation">{</span>
+      <span class="token property">"width"</span><span class="token operator">:</span> <span class="token number">256</span><span class="token punctuation">,</span>
+      <span class="token property">"height"</span><span class="token operator">:</span> <span class="token number">256</span><span class="token punctuation">,</span>
+      <span class="token property">"scaleFactors"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+        <span class="token number">1</span><span class="token punctuation">,</span>
+        <span class="token number">2</span><span class="token punctuation">,</span>
+        <span class="token number">4</span><span class="token punctuation">,</span>
+        <span class="token number">8</span><span class="token punctuation">,</span>
+        <span class="token number">16</span>
+      <span class="token punctuation">]</span>
+    <span class="token punctuation">}</span>
+  <span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"extraQualities"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+    <span class="token string">"bitonal"</span><span class="token punctuation">,</span>
+    <span class="token string">"color"</span><span class="token punctuation">,</span>
+    <span class="token string">"gray"</span>
+  <span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"extraFormats"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+    <span class="token string">"tif"</span><span class="token punctuation">,</span>
+    <span class="token string">"gif"</span>
+  <span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"extraFeatures"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+    <span class="token string">"baseUriRedirect"</span><span class="token punctuation">,</span>
+    <span class="token string">"canonicalLinkHeader"</span><span class="token punctuation">,</span>
+    <span class="token string">"cors"</span><span class="token punctuation">,</span>
+    <span class="token string">"jsonldMediaType"</span><span class="token punctuation">,</span>
+    <span class="token string">"mirroring"</span><span class="token punctuation">,</span>
+    <span class="token string">"profileLinkHeader"</span><span class="token punctuation">,</span>
+    <span class="token string">"regionByPct"</span><span class="token punctuation">,</span>
+    <span class="token string">"regionByPx"</span><span class="token punctuation">,</span>
+    <span class="token string">"regionSquare"</span><span class="token punctuation">,</span>
+    <span class="token string">"rotationArbitrary"</span><span class="token punctuation">,</span>
+    <span class="token string">"rotationBy90s"</span><span class="token punctuation">,</span>
+    <span class="token string">"sizeByConfinedWh"</span><span class="token punctuation">,</span>
+    <span class="token string">"sizeByH"</span><span class="token punctuation">,</span>
+    <span class="token string">"sizeByPct"</span><span class="token punctuation">,</span>
+    <span class="token string">"sizeByW"</span><span class="token punctuation">,</span>
+    <span class="token string">"sizeByWh"</span>
+  <span class="token punctuation">]</span>
+<span class="token punctuation">}</span></code></pre></div>
 <p>This manifest needed to be updated and supplemented for the project, so Olamulu built a Node JS project to do this.
 The resulting manifest was then rendered as:</p>
 
@@ -271,152 +269,150 @@ The resulting manifest was then rendered as:</p>
             </div>
           </div>
           
-<deckgo-highlight-code language="json" terminal="carbon" editable="true"  >
-          <code slot="code">{
-  &quot;@context&quot;: &quot;https://iiif.io/api/presentation/3/context.json&quot;,
-  &quot;id&quot;: &quot;https://miniatures-iiif.fitzmuseum.cam.ac.uk/AGOID.29376/manifest.json&quot;,
-  &quot;type&quot;: &quot;Manifest&quot;,
-  &quot;label&quot;: {
-    &quot;en&quot;: [
-      &quot;Portrait of a Young Woman, called Mrs Cam of Newport, Gloucestershire&quot;
-    ]
-  },
-  &quot;summary&quot;: {
-    &quot;en&quot;: [
-      &quot;UV image: loss of colours are evident in the lower part of the miniature, which appears white as the parchment and does not show the orange UV colour typical of lead white, used for the dress. Other retouched areas are evident on the background, at the top and right side.\nThe calcium and lead MA-XRF maps show a possible change in the length of the hair.&quot;
-    ]
-  },
-  &quot;requiredStatement&quot;: {
-    &quot;label&quot;: {
-      &quot;en&quot;: [
-        &quot;Collection&quot;
-      ]
-    },
-    &quot;value&quot;: {
-      &quot;en&quot;: [
-        &quot;Fitzwilliam Museum&quot;
-      ]
-    }
-  },
-  &quot;rights&quot;: &quot;https://creativecommons.org/licenses/by-nc-nd/4.0/&quot;,
-  &quot;items&quot;: [
-    {
-      &quot;id&quot;: &quot;https://miniatures-iiif.fitzmuseum.cam.ac.uk/AGOID.29376/canvas/0&quot;,
-      &quot;type&quot;: &quot;Canvas&quot;,
-      &quot;height&quot;: 3895,
-      &quot;width&quot;: 3053,
-      &quot;items&quot;: [
-        {
-          &quot;id&quot;: &quot;https://miniatures-iiif.fitzmuseum.cam.ac.uk/AGOID.29376/page/0/0&quot;,
-          &quot;type&quot;: &quot;AnnotationPage&quot;,
-          &quot;items&quot;: [
-            {
-              &quot;id&quot;: &quot;https://miniatures-iiif.fitzmuseum.cam.ac.uk/AGOID.29376/painting/0&quot;,
-              &quot;type&quot;: &quot;Annotation&quot;,
-              &quot;motivation&quot;: &quot;painting&quot;,
-              &quot;body&quot;: {
-                &quot;type&quot;: &quot;Choice&quot;,
-                &quot;items&quot;: [
-                  {
-                    &quot;id&quot;: &quot;https://iiif.fitz.ms/iiif/3/35c6a5ef-7d3c-4196-9d4e-74dd7d16e954.jpg/full/max/0/default.jpg&quot;,
-                    &quot;type&quot;: &quot;Image&quot;,
-                    &quot;format&quot;: &quot;image/jpeg&quot;,
-                    &quot;height&quot;: 3895,
-                    &quot;width&quot;: 3053,
-                    &quot;label&quot;: {
-                      &quot;en&quot;: [
-                        &quot;Natural Light&quot;
-                      ]
-                    },
-                    &quot;service&quot;: [
-                      {
-                        &quot;id&quot;: &quot;https://iiif.fitz.ms/iiif/3/35c6a5ef-7d3c-4196-9d4e-74dd7d16e954.jpg&quot;,
-                        &quot;type&quot;: &quot;ImageService3&quot;,
-                        &quot;profile&quot;: &quot;level2&quot;
-                      }
-                    ]
-                  },
-                  {
-                    &quot;id&quot;: &quot;https://iiif.fitz.ms/iiif/3/2a81a8dd-8935-42c5-8dd9-2d39a44c51b4.jpg/full/max/0/default.jpg&quot;,
-                    &quot;type&quot;: &quot;Image&quot;,
-                    &quot;format&quot;: &quot;image/jpeg&quot;,
-                    &quot;height&quot;: 3895,
-                    &quot;width&quot;: 3053,
-                    &quot;label&quot;: {
-                      &quot;en&quot;: [
-                        &quot;Raking Light&quot;
-                      ]
-                    },
-                    &quot;service&quot;: [
-                      {
-                        &quot;id&quot;: &quot;https://iiif.fitz.ms/iiif/3/2a81a8dd-8935-42c5-8dd9-2d39a44c51b4.jpg&quot;,
-                        &quot;type&quot;: &quot;ImageService3&quot;,
-                        &quot;profile&quot;: &quot;level2&quot;
-                      }
-                    ]
-                  },
-                  {
-                    &quot;id&quot;: &quot;https://iiif.fitz.ms/iiif/3/2162870a-6bfa-440c-ad0b-b92f23e65ced.jpg/full/max/0/default.jpg&quot;,
-                    &quot;type&quot;: &quot;Image&quot;,
-                    &quot;format&quot;: &quot;image/jpeg&quot;,
-                    &quot;height&quot;: 3895,
-                    &quot;width&quot;: 3053,
-                    &quot;label&quot;: {
-                      &quot;en&quot;: [
-                        &quot;Infrared&quot;
-                      ]
-                    },
-                    &quot;service&quot;: [
-                      {
-                        &quot;id&quot;: &quot;https://iiif.fitz.ms/iiif/3/2162870a-6bfa-440c-ad0b-b92f23e65ced.jpg&quot;,
-                        &quot;type&quot;: &quot;ImageService3&quot;,
-                        &quot;profile&quot;: &quot;level2&quot;
-                      }
-                    ]
-                  },
-                  {
-                    &quot;id&quot;: &quot;https://iiif.fitz.ms/iiif/3/569a8cae-6c40-4962-bc6d-363534538552.jpg/full/max/0/default.jpg&quot;,
-                    &quot;type&quot;: &quot;Image&quot;,
-                    &quot;format&quot;: &quot;image/jpeg&quot;,
-                    &quot;height&quot;: 3895,
-                    &quot;width&quot;: 3053,
-                    &quot;label&quot;: {
-                      &quot;en&quot;: [
-                        &quot;Ultraviolet&quot;
-                      ]
-                    },
-                    &quot;service&quot;: [
-                      {
-                        &quot;id&quot;: &quot;https://iiif.fitz.ms/iiif/3/569a8cae-6c40-4962-bc6d-363534538552.jpg&quot;,
-                        &quot;type&quot;: &quot;ImageService3&quot;,
-                        &quot;profile&quot;: &quot;level2&quot;
-                      }
-                    ]
-                  }
-                ]
-              },
-              &quot;target&quot;: &quot;https://miniatures-iiif.fitzmuseum.cam.ac.uk/AGOID.29376/canvas/0&quot;
-            }
-          ]
-        }
-      ],
-      &quot;physicalDimensions&quot;: {
-        &quot;type&quot;: &quot;PhysicalDimension&quot;,
-        &quot;profile&quot;: &quot;https://iiif.io/api/annex/extensions/physdim&quot;,
-        &quot;physicalScale&quot;: 0.0139,
-        &quot;physicalUnits&quot;: &quot;mm&quot;
-      },
-      &quot;annotations&quot;: [
-        {
-          &quot;id&quot;: &quot;httpss://miniatures-iiif.fitzmuseum.cam.ac.uk/AGOID.29376/page/0/0&quot;,
-          &quot;type&quot;: &quot;AnnotationPage&quot;,
-          &quot;items&quot;: []
-        }
-      ]
-    }
-  ]
-}</code>
-        </deckgo-highlight-code></article></div></div><div id="project" class="bg-pastel container-fluid"><div class="container"><div><div><p class="p-2"><a role="button" tabindex="0" href="https://unlocking-miniatures.fitzmuseum.cam.ac.uk/" class="text-white btn btn-dark">Project website</a></p></div><div><h4 class="p-2">Data sources</h4><ul><li><a href="https://github.com/FitzwilliamMuseum/fitz-unlocking-miniatures">Main site source code</a></li><li><a href="https://github.com/FitzwilliamMuseum/fitz-unlocking-miniatures-iiif-generator">IIIF generator code</a></li><li><a href="https://github.com/FitzwilliamMuseum/fitz-unlocking-miniatures-mirador">Mirador plugins</a></li></ul></div></div><div><h4 class="my-2 p-2">People I worked with</h4><ul><li>Megan Bushnell</li><li>Paola Ricciardi</li><li>Christine Kimbriel</li><li>Olivia Warren</li><li>Jeremy Ottevanger</li><li>Olamalu</li></ul></div><div><h4 class="p-2">Funding</h4><ul><li>Cambridge University</li></ul></div></div></div><div class="bg-pastel container-fluid"><div class="container"><div class="row"><div class="px-4 mb-2 col-md-12"><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/digital/">Digital</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/fitzwilliam/">Fitzwilliam</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/labels/">Labels</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/gatsby/">Gatsby</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/api/">Api</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/node/">Node</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/iiif/">IIIF</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/direct-us/">Direct Us</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/graph-ql/">Graph QL</a></div></div></div></div></main><footer class="mt-auto footer-style-module--footer--73f6d"><div class="container"><div class="pt-3 pb-5 h-25 row"><div class="col-md-4"><h3>Licensing</h3><p class="text-white">Words: <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC-BY</a><br/>Images: <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC-BY</a><br/>Code: <a href="https://opensource.org/licenses/MIT" rel="noopener noreferrer" target="_blank">MIT</a><br/>© <!-- -->2026<!-- --> Daniel Pett</p></div><div class="col-md-2"><h3>About me</h3><ul class="text-white"><li><a class="text-white" href="/biography/">Biography</a></li><li><a class="text-white" href="/photographs/">Photographs</a></li><li><a class="text-white" href="/publications/">Publications</a></li><li><a class="text-white" href="/grants/">Grants awarded</a></li></ul></div><div class="col-md-6"><h3>Follow me</h3><a href="https://facebook.com/danielpett" class="text-white" aria-label="My facebook profile" rel="noopener noreferrer" target="_blank"><svg data-prefix="fab" data-icon="facebook" class="fa-facebook m-2 svg-inline--fa fa-2x" role="img" viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5l0-170.3-52.8 0 0-78.2 52.8 0 0-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4l0 70.8c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2l0 27.8 83.6 0-14.4 78.2-69.3 0 0 175.9C413.8 494.8 512 386.9 512 256z"></path></svg></a><a href="https://instagram.com/danielejpett" class="text-white" aria-label="My Instagram profile" rel="noopener noreferrer" target="_blank"><svg data-prefix="fab" data-icon="instagram" class="fa-instagram m-2 svg-inline--fa fa-2x" role="img" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg></a><a href="https://x.com/dejpett" class="text-white" aria-label="My twitter profile" rel="noopener noreferrer" target="_blank"><svg data-prefix="fab" data-icon="x-twitter" class="fa-x-twitter m-2 svg-inline--fa fa-2x" role="img" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"></path></svg></a><a href="https://github.com/portableant" class="text-white" aria-label="My GitHub account profile" rel="noopener noreferrer" target="_blank"><svg data-prefix="fab" data-icon="github" class="fa-github m-2 svg-inline--fa fa-2x" role="img" viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"></path></svg></a><a href="https://www.linkedin.com/in/danielpett/" class="text-white" aria-label="My Linkedin account profile" rel="noopener noreferrer" target="_blank"><svg data-prefix="fab" data-icon="linkedin" class="fa-linkedin m-2 svg-inline--fa fa-2x" role="img" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M416 32L31.9 32C14.3 32 0 46.5 0 64.3L0 447.7C0 465.5 14.3 480 31.9 480L416 480c17.6 0 32-14.5 32-32.3l0-383.4C448 46.5 433.6 32 416 32zM135.4 416l-66.4 0 0-213.8 66.5 0 0 213.8-.1 0zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77zM384.3 416l-66.4 0 0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2z"></path></svg></a><a href="https://orcid.org/0000-0002-0246-2335" class="text-white" aria-label="My ORCID account profile" rel="noopener noreferrer" target="_blank"><img src="/static/orcid-e465520a516cbf50376841072642f47e.svg" class="fa-w-16 fa-2x m-2 svg-inline--fa" style="height:32px;width:32px" alt="ORCID" aria-hidden="true"/></a><a href="https://scholar.google.com/citations?user=39kTD8YAAAAJ&amp;hl=en" class="text-white" aria-label="My Google Scholar account profile" rel="noopener noreferrer" target="_blank"><svg data-prefix="fab" data-icon="google" class="fa-google m-2 svg-inline--fa fa-2x" role="img" viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M500 261.8C500 403.3 403.1 504 260 504 122.8 504 12 393.2 12 256S122.8 8 260 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9c-88.3-85.2-252.5-21.2-252.5 118.2 0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9l-140.8 0 0-85.3 236.1 0c2.3 12.7 3.9 24.9 3.9 41.4z"></path></svg></a><a href="https://sketchfab.com/danielpett" class="text-white" aria-label="My Sketchfab account profile" rel="noopener noreferrer" target="_blank"><img src="/static/sketchfab-logo-white-bab14852cf2e762e7c586b00bf437cfe.svg" class="fa-2x m-2 svg-inline--fa" style="height:32px;width:32px" alt="Sketchfab" aria-hidden="true"/></a></div></div></div></footer><div class="base-back-to-up rotate-hide"><div class="back-to-up-default" style="width:100%;height:100%;background-color:#192036;color:white"><div class="back-to-up-default-text"><span>UP</span></div><div class="to-up-percent" style="width:100%;height:100%;display:none">0%</div></div></div></div><div id="gatsby-announcer" style="position:absolute;top:0;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border:0" aria-live="assertive" aria-atomic="true"></div></div><script type="text/plain" data-category="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-M5H80B9MSP"></script><script type="text/plain" data-category="analytics">
+<div class="gatsby-highlight" data-language="json"><pre class="language-json"><code class="language-json"><span class="token punctuation">{</span>
+  <span class="token property">"@context"</span><span class="token operator">:</span> <span class="token string">"https://iiif.io/api/presentation/3/context.json"</span><span class="token punctuation">,</span>
+  <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://miniatures-iiif.fitzmuseum.cam.ac.uk/AGOID.29376/manifest.json"</span><span class="token punctuation">,</span>
+  <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"Manifest"</span><span class="token punctuation">,</span>
+  <span class="token property">"label"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+    <span class="token property">"en"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+      <span class="token string">"Portrait of a Young Woman, called Mrs Cam of Newport, Gloucestershire"</span>
+    <span class="token punctuation">]</span>
+  <span class="token punctuation">}</span><span class="token punctuation">,</span>
+  <span class="token property">"summary"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+    <span class="token property">"en"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+      <span class="token string">"UV image: loss of colours are evident in the lower part of the miniature, which appears white as the parchment and does not show the orange UV colour typical of lead white, used for the dress. Other retouched areas are evident on the background, at the top and right side.\nThe calcium and lead MA-XRF maps show a possible change in the length of the hair."</span>
+    <span class="token punctuation">]</span>
+  <span class="token punctuation">}</span><span class="token punctuation">,</span>
+  <span class="token property">"requiredStatement"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+    <span class="token property">"label"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+      <span class="token property">"en"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+        <span class="token string">"Collection"</span>
+      <span class="token punctuation">]</span>
+    <span class="token punctuation">}</span><span class="token punctuation">,</span>
+    <span class="token property">"value"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+      <span class="token property">"en"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+        <span class="token string">"Fitzwilliam Museum"</span>
+      <span class="token punctuation">]</span>
+    <span class="token punctuation">}</span>
+  <span class="token punctuation">}</span><span class="token punctuation">,</span>
+  <span class="token property">"rights"</span><span class="token operator">:</span> <span class="token string">"https://creativecommons.org/licenses/by-nc-nd/4.0/"</span><span class="token punctuation">,</span>
+  <span class="token property">"items"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+    <span class="token punctuation">{</span>
+      <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://miniatures-iiif.fitzmuseum.cam.ac.uk/AGOID.29376/canvas/0"</span><span class="token punctuation">,</span>
+      <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"Canvas"</span><span class="token punctuation">,</span>
+      <span class="token property">"height"</span><span class="token operator">:</span> <span class="token number">3895</span><span class="token punctuation">,</span>
+      <span class="token property">"width"</span><span class="token operator">:</span> <span class="token number">3053</span><span class="token punctuation">,</span>
+      <span class="token property">"items"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+        <span class="token punctuation">{</span>
+          <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://miniatures-iiif.fitzmuseum.cam.ac.uk/AGOID.29376/page/0/0"</span><span class="token punctuation">,</span>
+          <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"AnnotationPage"</span><span class="token punctuation">,</span>
+          <span class="token property">"items"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+            <span class="token punctuation">{</span>
+              <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://miniatures-iiif.fitzmuseum.cam.ac.uk/AGOID.29376/painting/0"</span><span class="token punctuation">,</span>
+              <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"Annotation"</span><span class="token punctuation">,</span>
+              <span class="token property">"motivation"</span><span class="token operator">:</span> <span class="token string">"painting"</span><span class="token punctuation">,</span>
+              <span class="token property">"body"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+                <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"Choice"</span><span class="token punctuation">,</span>
+                <span class="token property">"items"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                  <span class="token punctuation">{</span>
+                    <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://iiif.fitz.ms/iiif/3/35c6a5ef-7d3c-4196-9d4e-74dd7d16e954.jpg/full/max/0/default.jpg"</span><span class="token punctuation">,</span>
+                    <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"Image"</span><span class="token punctuation">,</span>
+                    <span class="token property">"format"</span><span class="token operator">:</span> <span class="token string">"image/jpeg"</span><span class="token punctuation">,</span>
+                    <span class="token property">"height"</span><span class="token operator">:</span> <span class="token number">3895</span><span class="token punctuation">,</span>
+                    <span class="token property">"width"</span><span class="token operator">:</span> <span class="token number">3053</span><span class="token punctuation">,</span>
+                    <span class="token property">"label"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+                      <span class="token property">"en"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                        <span class="token string">"Natural Light"</span>
+                      <span class="token punctuation">]</span>
+                    <span class="token punctuation">}</span><span class="token punctuation">,</span>
+                    <span class="token property">"service"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                      <span class="token punctuation">{</span>
+                        <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://iiif.fitz.ms/iiif/3/35c6a5ef-7d3c-4196-9d4e-74dd7d16e954.jpg"</span><span class="token punctuation">,</span>
+                        <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"ImageService3"</span><span class="token punctuation">,</span>
+                        <span class="token property">"profile"</span><span class="token operator">:</span> <span class="token string">"level2"</span>
+                      <span class="token punctuation">}</span>
+                    <span class="token punctuation">]</span>
+                  <span class="token punctuation">}</span><span class="token punctuation">,</span>
+                  <span class="token punctuation">{</span>
+                    <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://iiif.fitz.ms/iiif/3/2a81a8dd-8935-42c5-8dd9-2d39a44c51b4.jpg/full/max/0/default.jpg"</span><span class="token punctuation">,</span>
+                    <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"Image"</span><span class="token punctuation">,</span>
+                    <span class="token property">"format"</span><span class="token operator">:</span> <span class="token string">"image/jpeg"</span><span class="token punctuation">,</span>
+                    <span class="token property">"height"</span><span class="token operator">:</span> <span class="token number">3895</span><span class="token punctuation">,</span>
+                    <span class="token property">"width"</span><span class="token operator">:</span> <span class="token number">3053</span><span class="token punctuation">,</span>
+                    <span class="token property">"label"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+                      <span class="token property">"en"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                        <span class="token string">"Raking Light"</span>
+                      <span class="token punctuation">]</span>
+                    <span class="token punctuation">}</span><span class="token punctuation">,</span>
+                    <span class="token property">"service"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                      <span class="token punctuation">{</span>
+                        <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://iiif.fitz.ms/iiif/3/2a81a8dd-8935-42c5-8dd9-2d39a44c51b4.jpg"</span><span class="token punctuation">,</span>
+                        <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"ImageService3"</span><span class="token punctuation">,</span>
+                        <span class="token property">"profile"</span><span class="token operator">:</span> <span class="token string">"level2"</span>
+                      <span class="token punctuation">}</span>
+                    <span class="token punctuation">]</span>
+                  <span class="token punctuation">}</span><span class="token punctuation">,</span>
+                  <span class="token punctuation">{</span>
+                    <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://iiif.fitz.ms/iiif/3/2162870a-6bfa-440c-ad0b-b92f23e65ced.jpg/full/max/0/default.jpg"</span><span class="token punctuation">,</span>
+                    <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"Image"</span><span class="token punctuation">,</span>
+                    <span class="token property">"format"</span><span class="token operator">:</span> <span class="token string">"image/jpeg"</span><span class="token punctuation">,</span>
+                    <span class="token property">"height"</span><span class="token operator">:</span> <span class="token number">3895</span><span class="token punctuation">,</span>
+                    <span class="token property">"width"</span><span class="token operator">:</span> <span class="token number">3053</span><span class="token punctuation">,</span>
+                    <span class="token property">"label"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+                      <span class="token property">"en"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                        <span class="token string">"Infrared"</span>
+                      <span class="token punctuation">]</span>
+                    <span class="token punctuation">}</span><span class="token punctuation">,</span>
+                    <span class="token property">"service"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                      <span class="token punctuation">{</span>
+                        <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://iiif.fitz.ms/iiif/3/2162870a-6bfa-440c-ad0b-b92f23e65ced.jpg"</span><span class="token punctuation">,</span>
+                        <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"ImageService3"</span><span class="token punctuation">,</span>
+                        <span class="token property">"profile"</span><span class="token operator">:</span> <span class="token string">"level2"</span>
+                      <span class="token punctuation">}</span>
+                    <span class="token punctuation">]</span>
+                  <span class="token punctuation">}</span><span class="token punctuation">,</span>
+                  <span class="token punctuation">{</span>
+                    <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://iiif.fitz.ms/iiif/3/569a8cae-6c40-4962-bc6d-363534538552.jpg/full/max/0/default.jpg"</span><span class="token punctuation">,</span>
+                    <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"Image"</span><span class="token punctuation">,</span>
+                    <span class="token property">"format"</span><span class="token operator">:</span> <span class="token string">"image/jpeg"</span><span class="token punctuation">,</span>
+                    <span class="token property">"height"</span><span class="token operator">:</span> <span class="token number">3895</span><span class="token punctuation">,</span>
+                    <span class="token property">"width"</span><span class="token operator">:</span> <span class="token number">3053</span><span class="token punctuation">,</span>
+                    <span class="token property">"label"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+                      <span class="token property">"en"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                        <span class="token string">"Ultraviolet"</span>
+                      <span class="token punctuation">]</span>
+                    <span class="token punctuation">}</span><span class="token punctuation">,</span>
+                    <span class="token property">"service"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                      <span class="token punctuation">{</span>
+                        <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"https://iiif.fitz.ms/iiif/3/569a8cae-6c40-4962-bc6d-363534538552.jpg"</span><span class="token punctuation">,</span>
+                        <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"ImageService3"</span><span class="token punctuation">,</span>
+                        <span class="token property">"profile"</span><span class="token operator">:</span> <span class="token string">"level2"</span>
+                      <span class="token punctuation">}</span>
+                    <span class="token punctuation">]</span>
+                  <span class="token punctuation">}</span>
+                <span class="token punctuation">]</span>
+              <span class="token punctuation">}</span><span class="token punctuation">,</span>
+              <span class="token property">"target"</span><span class="token operator">:</span> <span class="token string">"https://miniatures-iiif.fitzmuseum.cam.ac.uk/AGOID.29376/canvas/0"</span>
+            <span class="token punctuation">}</span>
+          <span class="token punctuation">]</span>
+        <span class="token punctuation">}</span>
+      <span class="token punctuation">]</span><span class="token punctuation">,</span>
+      <span class="token property">"physicalDimensions"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+        <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"PhysicalDimension"</span><span class="token punctuation">,</span>
+        <span class="token property">"profile"</span><span class="token operator">:</span> <span class="token string">"https://iiif.io/api/annex/extensions/physdim"</span><span class="token punctuation">,</span>
+        <span class="token property">"physicalScale"</span><span class="token operator">:</span> <span class="token number">0.0139</span><span class="token punctuation">,</span>
+        <span class="token property">"physicalUnits"</span><span class="token operator">:</span> <span class="token string">"mm"</span>
+      <span class="token punctuation">}</span><span class="token punctuation">,</span>
+      <span class="token property">"annotations"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+        <span class="token punctuation">{</span>
+          <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"httpss://miniatures-iiif.fitzmuseum.cam.ac.uk/AGOID.29376/page/0/0"</span><span class="token punctuation">,</span>
+          <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"AnnotationPage"</span><span class="token punctuation">,</span>
+          <span class="token property">"items"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token punctuation">]</span>
+        <span class="token punctuation">}</span>
+      <span class="token punctuation">]</span>
+    <span class="token punctuation">}</span>
+  <span class="token punctuation">]</span>
+<span class="token punctuation">}</span></code></pre></div></article></div></div><div id="project" class="bg-pastel container-fluid"><div class="container"><div><div><p class="p-2"><a role="button" tabindex="0" href="https://unlocking-miniatures.fitzmuseum.cam.ac.uk/" class="text-white btn btn-dark">Project website</a></p></div><div><h4 class="p-2">Data sources</h4><ul><li><a href="https://github.com/FitzwilliamMuseum/fitz-unlocking-miniatures">Main site source code</a></li><li><a href="https://github.com/FitzwilliamMuseum/fitz-unlocking-miniatures-iiif-generator">IIIF generator code</a></li><li><a href="https://github.com/FitzwilliamMuseum/fitz-unlocking-miniatures-mirador">Mirador plugins</a></li></ul></div></div><div><h4 class="my-2 p-2">People I worked with</h4><ul><li>Megan Bushnell</li><li>Paola Ricciardi</li><li>Christine Kimbriel</li><li>Olivia Warren</li><li>Jeremy Ottevanger</li><li>Olamalu</li></ul></div><div><h4 class="p-2">Funding</h4><ul><li>Cambridge University</li></ul></div></div></div><div class="bg-pastel container-fluid"><div class="container"><div class="row"><div class="px-4 mb-2 col-md-12"><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/digital/">Digital</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/fitzwilliam/">Fitzwilliam</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/labels/">Labels</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/gatsby/">Gatsby</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/api/">Api</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/node/">Node</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/iiif/">IIIF</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/direct-us/">Direct Us</a><a class="btn btn-dark mx-1 my-1 p-2 text-white" href="/tags/graph-ql/">Graph QL</a></div></div></div></div></main><footer class="mt-auto footer-style-module--footer--73f6d"><div class="container"><div class="pt-3 pb-5 h-25 row"><div class="col-md-4"><h3>Licensing</h3><p class="text-white">Words: <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC-BY</a><br/>Images: <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC-BY</a><br/>Code: <a href="https://opensource.org/licenses/MIT" rel="noopener noreferrer" target="_blank">MIT</a><br/>© <!-- -->2026<!-- --> Daniel Pett</p></div><div class="col-md-2"><h3>About me</h3><ul class="text-white"><li><a class="text-white" href="/biography/">Biography</a></li><li><a class="text-white" href="/photographs/">Photographs</a></li><li><a class="text-white" href="/publications/">Publications</a></li><li><a class="text-white" href="/grants/">Grants awarded</a></li></ul></div><div class="col-md-6"><h3>Follow me</h3><a href="https://facebook.com/danielpett" class="text-white" aria-label="My facebook profile" rel="noopener noreferrer" target="_blank"><svg data-prefix="fab" data-icon="facebook" class="fa-facebook m-2 svg-inline--fa fa-2x" role="img" viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5l0-170.3-52.8 0 0-78.2 52.8 0 0-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4l0 70.8c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2l0 27.8 83.6 0-14.4 78.2-69.3 0 0 175.9C413.8 494.8 512 386.9 512 256z"></path></svg></a><a href="https://instagram.com/danielejpett" class="text-white" aria-label="My Instagram profile" rel="noopener noreferrer" target="_blank"><svg data-prefix="fab" data-icon="instagram" class="fa-instagram m-2 svg-inline--fa fa-2x" role="img" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg></a><a href="https://x.com/dejpett" class="text-white" aria-label="My twitter profile" rel="noopener noreferrer" target="_blank"><svg data-prefix="fab" data-icon="x-twitter" class="fa-x-twitter m-2 svg-inline--fa fa-2x" role="img" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"></path></svg></a><a href="https://github.com/portableant" class="text-white" aria-label="My GitHub account profile" rel="noopener noreferrer" target="_blank"><svg data-prefix="fab" data-icon="github" class="fa-github m-2 svg-inline--fa fa-2x" role="img" viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"></path></svg></a><a href="https://www.linkedin.com/in/danielpett/" class="text-white" aria-label="My Linkedin account profile" rel="noopener noreferrer" target="_blank"><svg data-prefix="fab" data-icon="linkedin" class="fa-linkedin m-2 svg-inline--fa fa-2x" role="img" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M416 32L31.9 32C14.3 32 0 46.5 0 64.3L0 447.7C0 465.5 14.3 480 31.9 480L416 480c17.6 0 32-14.5 32-32.3l0-383.4C448 46.5 433.6 32 416 32zM135.4 416l-66.4 0 0-213.8 66.5 0 0 213.8-.1 0zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77zM384.3 416l-66.4 0 0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2z"></path></svg></a><a href="https://orcid.org/0000-0002-0246-2335" class="text-white" aria-label="My ORCID account profile" rel="noopener noreferrer" target="_blank"><img src="/static/orcid-e465520a516cbf50376841072642f47e.svg" class="fa-w-16 fa-2x m-2 svg-inline--fa" style="height:32px;width:32px" alt="ORCID" aria-hidden="true"/></a><a href="https://scholar.google.com/citations?user=39kTD8YAAAAJ&amp;hl=en" class="text-white" aria-label="My Google Scholar account profile" rel="noopener noreferrer" target="_blank"><svg data-prefix="fab" data-icon="google" class="fa-google m-2 svg-inline--fa fa-2x" role="img" viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M500 261.8C500 403.3 403.1 504 260 504 122.8 504 12 393.2 12 256S122.8 8 260 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9c-88.3-85.2-252.5-21.2-252.5 118.2 0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9l-140.8 0 0-85.3 236.1 0c2.3 12.7 3.9 24.9 3.9 41.4z"></path></svg></a><a href="https://sketchfab.com/danielpett" class="text-white" aria-label="My Sketchfab account profile" rel="noopener noreferrer" target="_blank"><img src="/static/sketchfab-logo-white-bab14852cf2e762e7c586b00bf437cfe.svg" class="fa-2x m-2 svg-inline--fa" style="height:32px;width:32px" alt="Sketchfab" aria-hidden="true"/></a></div></div></div></footer><div class="base-back-to-up rotate-hide"><div class="back-to-up-default" style="width:100%;height:100%;background-color:#192036;color:white"><div class="back-to-up-default-text"><span>UP</span></div><div class="to-up-percent" style="width:100%;height:100%;display:none">0%</div></div></div></div><div id="gatsby-announcer" style="position:absolute;top:0;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border:0" aria-live="assertive" aria-atomic="true"></div></div><script type="text/plain" data-category="analytics" src="https://www.googletagmanager.com/gtag/js?id=G-M5H80B9MSP"></script><script type="text/plain" data-category="analytics">
       
       
       if(!(navigator.doNotTrack == "1" || window.doNotTrack == "1")) {
@@ -430,6 +426,6 @@ The resulting manifest was then rendered as:</p>
           <script
             id="gatsby-chunk-mapping"
           >
-            window.___chunkMapping="{\"app\":[\"/app-7d1b01b37792934cf6f2.js\"],\"polyfills-dom\":[\"/polyfills-dom-eef9754961336c6167b8.js\"],\"polyfills-core-js\":[\"/polyfills-core-js-4af56ace3e3d003e69f3.js\"],\"component---src-pages-404-js\":[\"/component---src-pages-404-js-3ebc98bd2b2621216ec4.js\"],\"component---src-pages-index-js\":[\"/component---src-pages-index-js-4d5ceb2a8071db8f726d.js\"],\"component---src-pages-tags-js\":[\"/component---src-pages-tags-js-f4d0b95e2f41be805ee2.js\"],\"component---src-templates-blog-js\":[\"/component---src-templates-blog-js-302da9cb25dfcb088e61.js\"],\"component---src-templates-blog-page-js\":[\"/component---src-templates-blog-page-js-9f8f7876eef86bbcb811.js\"],\"component---src-templates-papers-js\":[\"/component---src-templates-papers-js-7c049554ef4575171d1e.js\"],\"component---src-templates-papers-page-js\":[\"/component---src-templates-papers-page-js-f6eecee93bafc82f0f4f.js\"],\"component---src-templates-photo-page-js\":[\"/component---src-templates-photo-page-js-247f19f9d34ac2d46db7.js\"],\"component---src-templates-photogrammetry-js\":[\"/component---src-templates-photogrammetry-js-91a4b6713c5667769aad.js\"],\"component---src-templates-photogrammetry-page-js\":[\"/component---src-templates-photogrammetry-page-js-d309eb92decc1ec9473f.js\"],\"component---src-templates-photographs-js\":[\"/component---src-templates-photographs-js-09beec6193ba37c37822.js\"],\"component---src-templates-projects-js\":[\"/component---src-templates-projects-js-57a5e68720249281a118.js\"],\"component---src-templates-projects-page-js\":[\"/component---src-templates-projects-page-js-ad43a2a31ff030be356c.js\"],\"component---src-templates-tags-js\":[\"/component---src-templates-tags-js-a8de3468427d2a7ee239.js\"],\"component---src-templates-talk-js\":[\"/component---src-templates-talk-js-bdc0df296e074c6141aa.js\"],\"component---src-templates-talks-page-js\":[\"/component---src-templates-talks-page-js-b597f50ee39ec1a29a6f.js\"]}";
+            window.___chunkMapping="{\"app\":[\"/app-64760af96a1c446fc1d0.js\"],\"polyfills-dom\":[\"/polyfills-dom-eef9754961336c6167b8.js\"],\"polyfills-core-js\":[\"/polyfills-core-js-4af56ace3e3d003e69f3.js\"],\"component---src-pages-404-js\":[\"/component---src-pages-404-js-3ebc98bd2b2621216ec4.js\"],\"component---src-pages-index-js\":[\"/component---src-pages-index-js-4d5ceb2a8071db8f726d.js\"],\"component---src-pages-tags-js\":[\"/component---src-pages-tags-js-f4d0b95e2f41be805ee2.js\"],\"component---src-templates-blog-js\":[\"/component---src-templates-blog-js-302da9cb25dfcb088e61.js\"],\"component---src-templates-blog-page-js\":[\"/component---src-templates-blog-page-js-9f8f7876eef86bbcb811.js\"],\"component---src-templates-papers-js\":[\"/component---src-templates-papers-js-7c049554ef4575171d1e.js\"],\"component---src-templates-papers-page-js\":[\"/component---src-templates-papers-page-js-f6eecee93bafc82f0f4f.js\"],\"component---src-templates-photo-page-js\":[\"/component---src-templates-photo-page-js-247f19f9d34ac2d46db7.js\"],\"component---src-templates-photogrammetry-js\":[\"/component---src-templates-photogrammetry-js-91a4b6713c5667769aad.js\"],\"component---src-templates-photogrammetry-page-js\":[\"/component---src-templates-photogrammetry-page-js-d309eb92decc1ec9473f.js\"],\"component---src-templates-photographs-js\":[\"/component---src-templates-photographs-js-09beec6193ba37c37822.js\"],\"component---src-templates-projects-js\":[\"/component---src-templates-projects-js-57a5e68720249281a118.js\"],\"component---src-templates-projects-page-js\":[\"/component---src-templates-projects-page-js-ad43a2a31ff030be356c.js\"],\"component---src-templates-tags-js\":[\"/component---src-templates-tags-js-a8de3468427d2a7ee239.js\"],\"component---src-templates-talk-js\":[\"/component---src-templates-talk-js-bdc0df296e074c6141aa.js\"],\"component---src-templates-talks-page-js\":[\"/component---src-templates-talks-page-js-b597f50ee39ec1a29a6f.js\"]}";
           </script>
-        <script>window.___webpackCompilationHash="b22ce0992dbe6de1bf53";</script><script src="/webpack-runtime-0c5e62056b171a7804a7.js" async></script><script src="/framework-2b16e430f7f493a920bb.js" async></script><script src="/app-7d1b01b37792934cf6f2.js" async></script><!-- slice-end id="_gatsby-scripts-1" --></body></html>
+        <script>window.___webpackCompilationHash="04d4ec7746a6c3a768fa";</script><script src="/webpack-runtime-0c5e62056b171a7804a7.js" async></script><script src="/framework-2b16e430f7f493a920bb.js" async></script><script src="/app-64760af96a1c446fc1d0.js" async></script><!-- slice-end id="_gatsby-scripts-1" --></body></html>
