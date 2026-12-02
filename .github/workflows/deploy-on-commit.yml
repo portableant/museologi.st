@@ -32,7 +32,7 @@ jobs:
           cache: 'npm'
 
       - name: Install dependencies
-        run: npm ci
+        run: rm -rf /home/runner/.npm/_cacache/tmp/git-clone* && npm ci
         env:
           HUSKY: 0
 
