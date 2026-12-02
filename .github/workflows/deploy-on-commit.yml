@@ -1,4 +1,4 @@
-name: Build and Deploy this site to GitHub Pages 
+name: Build and Deploy this site to GitHub Pages
 
 on:
   push:
@@ -32,7 +32,7 @@ jobs:
           cache: 'npm'
 
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Build Gatsby site
         run: npm run build

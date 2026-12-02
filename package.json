@@ -119,5 +119,20 @@
     "tmp": ">=0.2.4",
     "vanilla-cookieconsent": "^3.1.0",
     "xml2js": ">=0.5.0"
+  },
+  "allowScripts": {
+    "lmdb@2.5.2": true,
+    "lmdb@2.5.3": true,
+    "lmdb@2.8.5": true,
+    "@parcel/watcher@2.6.0": true,
+    "@swc/core@1.16.22": true,
+    "core-js@3.51.0": true,
+    "core-js-pure@3.51.0": true,
+    "es5-ext@0.10.64": true,
+    "fsevents@2.3.3": true,
+    "gatsby@5.16.1": true,
+    "gatsby-cli@5.16.0": true,
+    "msgpackr-extract@3.0.7": true,
+    "sharp@0.32.6": true
   }
 }
