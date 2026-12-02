@@ -1,4 +1,4 @@
-import { graphql } from "gatsby";
+import { graphql, withPrefix } from "gatsby";
 import * as React from "react";
 import Layout from "../components/layouts/layout";
 import { Container, Col } from "react-bootstrap";
@@ -8,9 +8,10 @@ import FairData from "../components/elements/fair-data";
 import Tags from '../components/elements/tag';
 import Seo from "../components/structure/SEO";
 import HeaderWithBreadcrumbs from "../components/structure/headerWithBreadcrumbs";
+import GLBSection from "../components/structure/GLBSection";
 
 const PhotogrammetryPageTemplate = React.memo(({ data: { markdownRemark }, pageContext }) => {
-    const { frontmatter, html } = markdownRemark;
+    const { frontmatter, glbFiles, html } = markdownRemark;
     const isSSR = typeof window === "undefined";
     const breadcrumb = pageContext?.breadcrumb;
 
@@ -44,6 +45,20 @@ const PhotogrammetryPageTemplate = React.memo(({ data: { markdownRemark }, pageC
                 </Col>
             </Container>
 
+            {frontmatter.glb && frontmatter.glb.length > 0 && (
+                <GLBSection models={frontmatter.glb
+                    .filter(model => model && model.file)
+                    .map((model, idx) => ({
+                        url: glbFiles?.[idx]?.publicURL
+                            ? glbFiles[idx].publicURL
+                            : model.file.startsWith("/") && !model.file.startsWith("//")
+                            ? withPrefix(model.file)
+                            : model.file,
+                        title: model.title || frontmatter.title,
+                        height: model.height
+                    }))} />
+            )}
+
             <Container fluid className="bg-pastel">
                 <Container>
                     <FairData {...fairDataProps} />
@@ -71,6 +86,16 @@ export const pageQuery = graphql`
     query ($id: String!) {
         markdownRemark(id: { eq: $id }) {
             ...MarkdownContent
+            frontmatter {
+                glb {
+                    file
+                    title
+                    height
+                }
+            }
+            glbFiles {
+                publicURL
+            }
         }
     }
 `;

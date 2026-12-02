@@ -93,6 +93,7 @@ module.exports = {
                     'node_modules/react-back-to-top/dist/BackToTop.css',
                     'node_modules/leaflet/dist/leaflet.css',
                     'node_modules/vanilla-cookieconsent/dist/cookieconsent.css',
+                    'node_modules/@micropasts/glb-model-viewer/dist/glb-model-viewer.css',
                     'static/plyr.css',
                 ],
                 purgeCSSOptions: {
@@ -431,6 +432,14 @@ module.exports = {
                 path: `${__dirname}/content/photogrammetry`,
             },
             __key: "photogrammetry"
+        },
+        {
+            resolve: `gatsby-source-filesystem`,
+            options: {
+                name: `glb`,
+                path: `${__dirname}/content/glb`,
+            },
+            __key: "glb"
         },
         {
             resolve: `gatsby-source-filesystem`,

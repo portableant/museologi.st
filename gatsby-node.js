@@ -1,5 +1,6 @@
 const _ = require("lodash")
 const fs = require("fs");
+const path = require("path");
 const {paginate} = require("gatsby-awesome-pagination");
 
 // Ensure that the required directories exist
@@ -359,14 +360,77 @@ exports.createSchemaCustomization = ({actions}) => {
     type MarkdownRemark implements Node {
       frontmatter: Frontmatter
       featuredImg: File @link(from: "featuredImg___NODE")
+      glbFiles: [File]
     }
     type Frontmatter {
       title: String!
       featuredImgUrl: String
       section: String
+      glb: [GlbModel]
+    }
+    type GlbModel {
+      file: String
+      title: String
+      height: Float
     }
   `)
 }
+
+exports.createResolvers = ({createResolvers}) => {
+    const glbDir = path.resolve(__dirname, "content/glb");
+
+    const resolveModelFile = async (modelUrl, markdownPath, context) => {
+        let modelPath;
+        if (modelUrl.startsWith("/glb/")) {
+            modelPath = path.resolve(glbDir, modelUrl.slice("/glb/".length));
+        } else if (modelUrl.startsWith("./") || modelUrl.startsWith("../")) {
+            modelPath = path.resolve(path.dirname(markdownPath), modelUrl);
+        } else {
+            return null;
+        }
+
+        const relativePath = path.relative(glbDir, modelPath);
+        if (relativePath === ".." || relativePath.startsWith(`..${path.sep}`) || path.isAbsolute(relativePath)) {
+            if (modelUrl.startsWith("/glb/")) {
+                throw new Error(`GLB model path must stay within content/glb: ${modelUrl}`);
+            }
+            return null;
+        }
+
+        const file = await context.nodeModel.findOne({
+            type: "File",
+            query: {
+                filter: {
+                    sourceInstanceName: {eq: "glb"},
+                    relativePath: {eq: relativePath.split(path.sep).join("/")}
+                }
+            }
+        });
+        if (!file) {
+            throw new Error(`GLB model not found in content/glb: ${modelUrl}`);
+        }
+        return file;
+    };
+
+    createResolvers({
+        MarkdownRemark: {
+            glbFiles: {
+                async resolve(source, args, context) {
+                    const models = source.frontmatter?.glb;
+                    if (!models || models.length === 0) {
+                        return null;
+                    }
+                    return Promise.all(models.map(model =>
+                        model?.file
+                            ? resolveModelFile(model.file, source.fileAbsolutePath, context)
+                            : null
+                    ));
+                }
+            }
+        }
+    });
+};
+
 exports.onCreateWebpackConfig = ({stage, loaders, actions}) => {
     if (stage === "build-html") {
         actions.setWebpackConfig({
