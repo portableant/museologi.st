@@ -57,9 +57,7 @@ const TalksPageTemplate = React.memo(({data: {markdownRemark}, pageContext}) => 
                     dangerouslySetInnerHTML={{ __html: html }}
                 />
             </Container>
-            {!isSSR && frontmatter.manifests && frontmatter.manifests.length > 0 && (
-                <IIIFSection manifests={frontmatter.manifests} />
-            )}
+            <IIIFSection manifests={frontmatter.manifests} />
             <Tags tags={frontmatter.tags} />
             {!isSSR && frontmatter.geo_lat && (
                 <Map

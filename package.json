@@ -34,9 +34,10 @@
     "@fortawesome/free-solid-svg-icons": "^7.2.0",
     "@fortawesome/react-fontawesome": "^3.3.1",
     "@mdx-js/react": "^2.3.0",
+    "@micropasts/glb-model-viewer": "^1.0.23",
+    "@micropasts/iiif-viewer": "^1.0.24",
     "@playwright/test": "^1.60.0",
     "@popperjs/core": "^2.11.8",
-    "@samvera/clover-iiif": "^3.9.2",
     "@svgr/webpack": "^8.1.0",
     "bootstrap": "^5.3.8",
     "decode-uri-component": "^0.4.1",
@@ -92,6 +93,7 @@
   },
   "devDependencies": {
     "@babel/helpers": "^7.29.2",
+    "@parcel/reporter-dev-server": ">=2.16.4",
     "axios": ">=1.16.1",
     "base-x": ">=3.0.11",
     "brace-expansion": "^5.0.6",
@@ -99,7 +101,6 @@
     "immutable": ">=3.8.3",
     "katex": "^0.16.47",
     "nanoid": ">=5.1.11",
-    "@parcel/reporter-dev-server": ">=2.16.4",
     "serialize-javascript": ">=7.0.5"
   },
   "overrides": {

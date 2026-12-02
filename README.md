@@ -19,30 +19,35 @@ directly, but most is embedded from YouTube.
 
 ## Development and deployment
 
-Testing and building for this system is pretty easy, just follow the instructions below.
+The commands below have been tested with Node.js 20.20.2 and npm 10.8.2.
 
 ### :wrench: Development
-To run this system locally for development, you will need to have NodeJS installed. 
-
-Once you have that, you can run:
+Install the locked dependencies and start Gatsby:
 
 ```shell
-npm install
-gatsby develop
+npm ci
+npm run develop
 ```
+
+If installation fails while Sharp tries to compile against a broken system
+libvips installation, retry with `SHARP_IGNORE_GLOBAL_LIBVIPS=1 npm ci`.
+This tells Sharp to use its bundled libvips instead. `npm ci` replaces the
+existing `node_modules` directory.
 
 ### :hammer: Building
 
-To build for production, run:
+Mermaid rendering requires Playwright's Chromium headless shell. Install it
+before building or opening pages containing Mermaid diagrams:
 
 ```shell
-gatsby build
+npx playwright install chromium --only-shell
+npm run build
 ```
 
 To test the build locally, run:
 
 ```shell
-gatsby serve
+npm run serve
 ```
 
 ### :rocket: Deployment
@@ -56,23 +61,11 @@ This aliases to `gh-pages -d public` and will deploy the site to the `gh-pages` 
 
 ### :mechanical_arm: Automation via actions
 
-This site is automatically built and deployed using GitHub actions. The workflow is in `.github/workflows/deploy-on-commit.yml` and 
-is triggered on push to the `main` branch. Recently this started to fail with this error, which I found hard to track down: 
-
-```ERR! npm ERR! command sh -c husky install```
-
-I have added an extra step to install husky and correct permissions.
-
-```yaml
-      - name: Set up Gatsby
-        run: |
-          npm install husky -g
-          npx husky install
-          chmod +x .husky/*
-          npm install -D @playwright/test@latest
-          npx playwright install
-          npm install --verbose
-```
+This site is automatically built and deployed using GitHub Actions. The workflow
+is in `.github/workflows/deploy-on-commit.yml` and is triggered on push to the
+`main` branch. Its setup should be reviewed: it currently assumes a `.husky`
+directory exists, installs Playwright at `latest` rather than using the lockfile,
+and does not pin a Node.js version.
 
 ## License
 
