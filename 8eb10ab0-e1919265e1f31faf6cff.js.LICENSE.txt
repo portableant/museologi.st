@@ -1,0 +1,9 @@
+//! Built on 2026-09-09
+
+//! Git commit: v6.1.1-0-201d4783
+
+//! License: http://openseadragon.github.io/license/
+
+//! http://openseadragon.github.io
+
+//! openseadragon 6.1.1

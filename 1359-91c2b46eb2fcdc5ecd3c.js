@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmuseologi_st=self.webpackChunkmuseologi_st||[]).push([[1359],{1359:function(e,s,u){u.r(s),u.d(s,{IIIFViewer:function(){return n.I}});var n=u(1758)}}]);
