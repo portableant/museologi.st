@@ -31,7 +31,7 @@ export const imageSharpDataFragment = graphql`
     gatsbyImageData(
       placeholder: DOMINANT_COLOR
       height: 600
-      formats: [AUTO, WEBP]
+      formats: [WEBP]
       width: 1200
       quality: 90
       transformOptions: { 
