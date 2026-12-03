@@ -21,6 +21,7 @@ export default function PhotographsPageTemplate({data: {markdownRemark}, pageCon
                     breadcrumbs={breadcrumb?.crumbs || []}
                     title={frontmatter.title}
                     date={frontmatter.date}
+                    narrow
                 />
             <Container className="mt-4">
                 <Row className={"post-body"}>

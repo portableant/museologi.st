@@ -15,17 +15,17 @@ const TagsPage = ({ data, pageContext }) => {
     <Layout>
       <HeaderWithBreadcrumbs breadcrumbs={breadcrumbs || []} title={'Tags'} />
       <Container>
-        <Row className="post-body">
-          <ul className="list-group-flush row">
+        <Row>
+          <ul className="tag-index row g-0">
             {group.map(tag => (
               <li 
                 key={tag.fieldValue} 
-                className="list-item col-md-4 border-top py-2 d-flex justify-content-between align-items-start"
+                className="tag-index-item col-md-4"
               >
                 <Link to={`/tags/${kebabCase(tag.fieldValue)}/`}>
                   {startCase(tag.fieldValue)}
                 </Link>
-                <span className="badge bg-dark">{tag.totalCount}</span>
+                <span className="tag-index-count">{tag.totalCount}</span>
               </li>
             ))}
           </ul>

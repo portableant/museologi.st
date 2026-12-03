@@ -57,7 +57,7 @@
     margin-bottom: 1rem;
     color: #ff8b7b;
     font-size: 0.68rem;
-    font-family: "public-sans", Arial, sans-serif;
+    font-family: "Public Sans", Arial, sans-serif;
     font-weight: 800;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -90,14 +90,15 @@
     margin-bottom: 1.25rem;
     color: #fff;
     font-size: 0.72rem;
-    font-family: "public-sans", Arial, sans-serif;
+    font-family: "Public Sans", Arial, sans-serif;
     font-weight: 800;
     letter-spacing: 0.12em;
     text-transform: uppercase;
 }
 
 .footer :global(.footer-nav li) {
-    font-family: "public-sans", Arial, sans-serif;
+    font-family: "Sorts Mill Goudy", Georgia, serif;
+    font-size: 1.05rem;
     padding: 0.18rem 0;
 }
 
@@ -143,7 +144,7 @@
     margin-top: 1.5rem;
     color: rgba(255, 255, 255, 0.42);
     font-size: 0.75rem;
-    font-family: "public-sans", Arial, sans-serif;
+    font-family: "Public Sans", Arial, sans-serif;
 }
 
 .footer :global(.footer-rule) {
@@ -159,7 +160,7 @@
     margin: 0;
     color: rgba(255, 255, 255, 0.44);
     font-size: 0.78rem;
-    font-family: "public-sans", Arial, sans-serif;
+    font-family: "Public Sans", Arial, sans-serif;
 }
 
 .footer :global(.footer-signoff span:first-child) {

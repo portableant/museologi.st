@@ -50,6 +50,7 @@ const TalksPageTemplate = React.memo(({data: {markdownRemark}, pageContext}) => 
                 title={frontmatter.title}
                 date={frontmatter.date}
                 readingTime={readingTimeText}
+                narrow
             />
             <Container className="post-body">
                 <div

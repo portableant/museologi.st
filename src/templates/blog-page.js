@@ -31,6 +31,7 @@ const BlogPageTemplate = React.memo(({ data: { markdownRemark }, pageContext }) 
                     title={frontmatter.title}
                     date={frontmatter.date}
                     readingTime={formattedReadingTime}
+                    narrow
                 />
             <Container>
                 <Row className="post-body">

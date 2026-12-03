@@ -13,7 +13,7 @@ body {
 
 :root {
     --font-serif: "Sorts Mill Goudy", Georgia, serif;
-    --font-sans: "public-sans", Arial, sans-serif;
+    --font-sans: "Public Sans", Arial, sans-serif;
     --ink: #101d2c;
     --paper: #f7f8fc;
     --accent: #ff6b57;
@@ -393,6 +393,10 @@ a {
     padding-bottom: 2.5rem;
 }
 
+.page-heading-narrow {
+    max-width: 850px;
+}
+
 .page-heading h1 {
     max-width: 18ch;
     margin: 0.5rem 0 1rem;
@@ -423,6 +427,93 @@ a {
     font-size: 1.15rem;
     font-family: var(--font-serif);
     line-height: 1.7;
+}
+
+.article-tags {
+    padding: 2rem 0 2.5rem;
+    background: #eef1fb;
+    border-top: 1px solid var(--line);
+}
+
+.article-tags-inner {
+    max-width: 850px;
+}
+
+.article-tags-label {
+    margin-bottom: 0.8rem;
+    color: var(--muted);
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    font-weight: 750;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+}
+
+.article-tags-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+}
+
+.tag-chip {
+    display: inline-flex;
+    padding: 0.48rem 0.72rem;
+    color: var(--ink);
+    background: transparent;
+    border: 1px solid rgba(16, 29, 44, 0.25);
+    border-radius: 999px;
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 650;
+    line-height: 1;
+    text-decoration: none;
+    transition: color 180ms ease, background 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.tag-chip:hover {
+    color: #fff;
+    background: var(--ink);
+    border-color: var(--ink);
+    transform: translateY(-1px);
+}
+
+.tag-index {
+    margin: 0 0 4rem;
+    padding: 0;
+    list-style: none;
+}
+
+.tag-index-item {
+    display: flex;
+    min-height: 58px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.9rem 1rem;
+    border-top: 1px solid var(--line);
+}
+
+.tag-index-item a {
+    color: var(--ink);
+    font-family: var(--font-serif);
+    font-size: 1.08rem;
+    text-decoration: none;
+}
+
+.tag-index-item a:hover {
+    color: #4657d4;
+}
+
+.tag-index-count {
+    min-width: 2rem;
+    padding: 0.3rem 0.45rem;
+    color: var(--muted);
+    background: #eef1fb;
+    border-radius: 999px;
+    font-family: var(--font-sans);
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-align: center;
 }
 
 .post-body {
@@ -463,16 +554,18 @@ a {
     content: '';
     position: absolute;
     left: 0;
-    bottom: .07em;
-    height: .1em;
+    bottom: 0.04em;
+    height: 0.08em;
     width: 100%;
-    background: linear-gradient(110deg, #e1f549, #29d0be, #6cb8ea, #ff5959);
+    background: var(--accent);
+    opacity: 0.72;
     z-index: -1;
-    transition: height .25s cubic-bezier(.6,0,.4,1);
+    transition: height 180ms ease, opacity 180ms ease;
 }
 
 .post-body a:hover::after {
-    height: .2em;
+    height: 0.22em;
+    opacity: 1;
 }
 
 blockquote {
@@ -510,11 +603,6 @@ figcaption {
 .post-body,
 #project li {
     list-style: square;
-}
-
-nav.pagination {
-    display: flex;
-    justify-content: space-between;
 }
 
 .fullscreen {
@@ -575,7 +663,7 @@ nav.pagination {
     font-family: var(--font-sans);
     display: flex;
     flex-wrap: wrap;
-    padding: 0.75rem 1rem;
+    padding: 0.75rem 0;
     margin-bottom: 1rem;
     list-style: none;
     padding-left: 0;
@@ -584,36 +672,55 @@ nav.pagination {
 }
 
 .breadcrumb-item {
-    color: #212529; /* Bootstrap dark text */
-    font-size: 1rem;
-    font-weight: 500;
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 650;
+    letter-spacing: 0.025em;
     text-decoration: none;
     position: relative;
 }
 
 .breadcrumb-item + .breadcrumb-item::before {
     content: "/";
-    padding: 0 0.5rem;
-    color: #6c757d;
+    padding: 0 0.65rem;
+    color: #98a2b3;
 }
 
 .breadcrumb-item a {
-    color: #212529;
-    text-decoration: underline;
-    text-decoration-color: #800080; /* Purple underline */
-    text-underline-offset: 2px;
+    color: var(--muted);
+    text-decoration: none;
     transition: color 0.2s;
 }
 
 .breadcrumb-item a:hover {
-    color: #800080;
-    text-decoration-color: #800080;
+    color: var(--accent);
 }
 
 .breadcrumb-item.active {
     color: #4657d4;
-    text-decoration: underline;
-    text-decoration-color: var(--accent);
     pointer-events: none;
     cursor: default;
+}
+
+nav.pagination {
+    display: flex;
+    justify-content: space-between;
+    min-height: 82px;
+    color: var(--muted);
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 650;
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+}
+
+nav.pagination .btn {
+    min-width: 126px;
+    padding: 0.7rem 1rem;
+    border: 0;
+    border-radius: 0;
+    font-family: var(--font-sans);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.035em;
 }

@@ -35,6 +35,7 @@ const PhotogrammetryPageTemplate = React.memo(({ data: { markdownRemark }, pageC
                     breadcrumbs={breadcrumb?.crumbs || []}
                     title={frontmatter.title}
                     date={frontmatter.date}
+                    narrow
                 />
             <Container>
                 <Col xs={12}>

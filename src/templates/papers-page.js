@@ -23,7 +23,8 @@ const PapersPageTemplate = ({ data: { markdownRemark }, pageContext }) => {
                         authors={frontmatter.authors}
                         citation={frontmatter.citation}
                         readingTime={formatReadingTime(timeToRead)}
-                        date={frontmatter.date} />
+                        date={frontmatter.date}
+                        narrow />
             <Container>
                 <Row className="post-body">
                     <div 

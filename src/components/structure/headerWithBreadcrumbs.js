@@ -11,11 +11,11 @@ const HeaderWithBreadcrumbs = ({
     authors,
     role,
     institution,
+    narrow = false,
     children,
 }) => {
     return (
-        <Container className="page-heading">
-            <Container fluid className="px-0">
+        <Container className={`page-heading ${narrow ? "page-heading-narrow" : ""}`}>
                 <Row className="mt-3">
                     <Col>
                         <Breadcrumbs breadcrumbs={breadcrumbs} />
@@ -83,7 +83,6 @@ const HeaderWithBreadcrumbs = ({
                         <Col>{children}</Col>
                     </Row>
                 )}
-            </Container>
         </Container>
     );
 };

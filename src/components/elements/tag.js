@@ -1,27 +1,36 @@
 import React from "react"
 import {kebabCase, startCase} from "lodash";
 import PropTypes from "prop-types"
-import {Col, Container, Row} from "react-bootstrap";
+import {Container} from "react-bootstrap";
 import {Link} from "gatsby";
 
-const Tags = ({tags = []}) => (
-    <Container fluid className={"bg-pastel"}>
-        <Container>
-            <Row>
-                {tags && tags.length > 0 && <Col md={12} className="px-4 mb-2">
-                    {tags.map((item, i) => (
-                        <Link to={`/tags/${kebabCase(item)}/`} className="btn btn-dark mx-1 my-1 p-2 text-white"
-                              key={i}>{startCase(item)}</Link>
-                    ))}
-                </Col>}
-            </Row>
-        </Container>
-    </Container>
+const Tags = ({tags = []}) => {
+    if (!Array.isArray(tags) || tags.length === 0) {
+        return null;
+    }
 
-)
+    return (
+        <aside className="article-tags" aria-labelledby="article-tags-heading">
+            <Container className="article-tags-inner">
+                <p id="article-tags-heading" className="article-tags-label">Filed under</p>
+                <div className="article-tags-list">
+                    {tags.map((item) => (
+                        <Link
+                            to={`/tags/${kebabCase(item)}/`}
+                            className="tag-chip"
+                            key={item}
+                        >
+                            {startCase(item)}
+                        </Link>
+                    ))}
+                </div>
+            </Container>
+        </aside>
+    );
+};
 
 Tags.propTypes = {
-    tags: PropTypes.array
+    tags: PropTypes.arrayOf(PropTypes.string)
 }
 
 export default Tags;

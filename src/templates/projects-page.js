@@ -39,6 +39,7 @@ const ProjectsPageTemplate = React.memo(({ data: { markdownRemark }, pageContext
                 readingTime={formattedReadingTime}
                 role={frontmatter.role}
                 institution={frontmatter.institution}
+                narrow
             />
         );
     }, [

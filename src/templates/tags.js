@@ -31,7 +31,7 @@ const Tags = ({pageContext, data}) => {
                 </Row>
                 <Row>
                     <Col md={4}>
-                        <Link className="my-3 btn-dark btn text-white" to="/tags">
+                        <Link className="section-link my-4" to="/tags">
                             All tags
                         </Link>
                     </Col>
