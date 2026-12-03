@@ -134,12 +134,6 @@ module.exports = {
             }
         },
         {
-            resolve: `gatsby-plugin-canonical-urls`,
-            options: {
-                siteUrl: siteUrl,
-            }
-        },
-        {
             resolve: "gatsby-plugin-svgr-svgo",
             options: {
                 rule: {
@@ -273,7 +267,17 @@ module.exports = {
       },
     },
         "gatsby-transformer-sharp",
-        "gatsby-plugin-sharp",
+        {
+            resolve: "gatsby-plugin-sharp",
+            options: {
+                defaults: {
+                    formats: ["auto", "webp"],
+                    quality: 80,
+                    breakpoints: [640, 960, 1280],
+                    backgroundColor: "transparent",
+                },
+            },
+        },
         "gatsby-plugin-mdx",
         {
             resolve: 'gatsby-plugin-manifest',
@@ -282,9 +286,6 @@ module.exports = {
             }
         },
         `gatsby-plugin-catch-links`,
-        "gatsby-plugin-mdx",
-        "gatsby-plugin-sharp",
-        "gatsby-transformer-sharp",
         {
             resolve: `gatsby-transformer-remark`,
             options: {
@@ -325,10 +326,10 @@ module.exports = {
                     {
                         resolve: `gatsby-remark-images`,
                         options: {
-                            maxWidth: 2000,
+                            maxWidth: 1400,
                             withWebp: true,
                             showCaptions: true,
-                            quality: 90,
+                            quality: 80,
                             linkImagesToOriginal: false,
                             backgroundColor: `transparent`,
                             loading: `lazy`,
@@ -341,8 +342,8 @@ module.exports = {
                             backgroundColor: '#fff',
                             linkImagesToOriginal: false,
                             wrapperStyle: 'padding-bottom: 0.5rem;',
-                            maxWidth: 1000,
-                            quality: 90,
+                            maxWidth: 900,
+                            quality: 80,
                         }
                     },
                     `gatsby-remark-prismjs-copy-button`, // The copy button plugin first

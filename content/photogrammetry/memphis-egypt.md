@@ -4,8 +4,8 @@ section: 3d
 description: 3D scans from Memphis, Egypt
 date: 2019-02-29T22:51:56+01:00
 last_modified_at: 2023-12-07T22:33:56
-featuredImg: ../images/backgrounds/mit_memphis.jpg
-background: ../images/backgrounds/mit_memphis.jpg
+featuredImg: ../images/2019/cairo/mit_memphis.jpg
+background: ../images/2019/cairo/mit_memphis.jpg
 geo_lat: 29.85
 geo_lon: 31.25
 slug: /photogrammetry/memphis-egypt

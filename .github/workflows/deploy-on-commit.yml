@@ -36,14 +36,15 @@ jobs:
           npm ci --ignore-scripts
           npm rebuild sharp
 
-      - name: Cache Playwright browsers
+      - name: Cache Gatsby build
         uses: actions/cache@v4
         with:
-          path: ~/.cache/ms-playwright
-          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
-
-      - name: Install Playwright Chromium
-        run: npx playwright install --with-deps chromium
+          path: |
+            .cache
+            node_modules/.cache
+          key: gatsby-${{ runner.os }}-${{ hashFiles('package-lock.json', 'gatsby-config.js') }}
+          restore-keys: |
+            gatsby-${{ runner.os }}-
 
       - name: Build Gatsby site
         run: npm run build
