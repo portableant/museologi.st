@@ -90,7 +90,7 @@ a {
 }
 
 .site-navbar .nav-link:hover,
-.site-navbar .nav-link[aria-current="page"] {
+.site-navbar .nav-link.active {
     color: #fff;
 }
 
@@ -108,7 +108,7 @@ a {
 }
 
 .site-navbar .nav-link:hover::after,
-.site-navbar .nav-link[aria-current="page"]::after {
+.site-navbar .nav-link.active::after {
     transform: scaleX(1);
 }
 

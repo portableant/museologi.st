@@ -107,6 +107,13 @@ module.exports = {
                         /active/, // Matches active classes for indicators and items
                         /^alert-/, 
                         /^breadcrumb-/, // Matches breadcrumb classes
+                        /breadcrumb/,
+                        /site-navbar/,
+                        /navbar/,
+                        /nav-link/,
+                        /collapse/,
+                        /collapsing/,
+                        /fixed-top/,
                         /^btn-/,
                         /carousel/, // Catch all for any carousel-related classes
                     ],

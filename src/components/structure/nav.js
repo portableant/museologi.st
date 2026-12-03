@@ -16,7 +16,7 @@ const NavBar = ({ siteTitle = "", menuLinks = [] }) => (
                     <Nav className="ms-auto align-items-lg-center" aria-label="Site navigation">
                         {Array.isArray(menuLinks) &&
                             menuLinks.map(({ id, link, name }) => (
-                                <Nav.Link as={Link} to={link} key={id}>
+                                <Nav.Link as={Link} to={link} activeClassName="active" key={id}>
                                     {name}
                                 </Nav.Link>
                             ))}
