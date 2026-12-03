@@ -32,10 +32,10 @@ const ClientOnlyGLBViewer = ({ modelUrl, title, heightMm }) => {
           modelUrl={modelUrl}
           title={title}
           knownMaxDimensionMm={heightMm || null}
-          initialTheme="dark"
+          initialTheme="light"
           enableDeepLink={false}
           enableTextureFilters={false}
-          
+          enableAr={true}
         />
       ) : (
         <div role="status">Loading 3D Model Viewer...</div>
