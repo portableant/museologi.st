@@ -1,5 +1,5 @@
 ---
-title: Setting up a IIIF system
+title: Setting up an IIIF system
 date: 2025-07-14
 last_modified_at: 2025-07-14
 description: "Instructions on how to set up IIIF services on AWS using Cantaloupe, Directus and S3"
