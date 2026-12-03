@@ -34,8 +34,8 @@ const renderIcon = (name) => {
         return (
             <img 
                 src={orcidIconSrc}
-                className="fa-w-16 fa-2x m-2 svg-inline--fa" 
-                style={{ height: 32, width: 32 }}
+                className="svg-inline--fa"
+                style={{ height: 20, width: 20 }}
                 alt="ORCID"
                 aria-hidden="true"
             />
@@ -45,8 +45,8 @@ const renderIcon = (name) => {
         return (
             <img 
                 src={sketchfabIconSrc}
-                className="fa-2x m-2 svg-inline--fa" 
-                style={{ height: 32, width: 32 }}
+                className="svg-inline--fa"
+                style={{ height: 20, width: 20 }}
                 alt="Sketchfab"
                 aria-hidden="true"
             />
@@ -56,8 +56,7 @@ const renderIcon = (name) => {
         return (
             <FontAwesomeIcon 
                 icon={iconMap[name]} 
-                size="2x" 
-                className="m-2 svg-inline--fa"
+                className="svg-inline--fa"
                 aria-hidden="true"
             />
         );
@@ -86,26 +85,25 @@ const Footer = ({ aboutLinks = [] }) => {
     return (
         <footer className={classes}>
             <Container>
-                <Row className="pt-3 pb-5 h-25">
-                    <Col md={4}>
-                        <h3>Licensing</h3>
-                        <p className="text-white">
-                            Words: <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC-BY</a>
-                            <br />
-                            Images: <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC-BY</a>
-                            <br />
-                            Code: <a href="https://opensource.org/licenses/MIT" rel="noopener noreferrer" target="_blank">MIT</a>
-                            <br />
-                            &copy; {currentYear} Daniel Pett
+                <div className="footer-hero">
+                    <p className="footer-kicker">Digital heritage, made tangible</p>
+                    <h2>Museums are places to ask better questions.</h2>
+                </div>
+                <Row className="g-5 footer-columns">
+                    <Col lg={5}>
+                        <h3>Daniel Pett</h3>
+                        <p className="footer-summary">
+                            Archaeologist and technologist working across collections,
+                            research, 3D documentation and open digital infrastructure.
                         </p>
                     </Col>
-                    <Col md={2}>
-                        <h3>About me</h3>
+                    <Col lg={3} md={6}>
+                        <p className="footer-column-label">Explore</p>
                         {aboutLinks.length > 0 && (
-                            <ul className="text-white">
+                            <ul className="footer-nav">
                                 {aboutLinks.map((link) => (
                                     <li key={link.id}>
-                                        <Link className="text-white" to={link.link}>
+                                        <Link to={link.link}>
                                             {link.name}
                                         </Link>
                                     </li>
@@ -113,13 +111,14 @@ const Footer = ({ aboutLinks = [] }) => {
                             </ul>
                         )}
                     </Col>
-                    <Col md={6}>
-                        <h3>Follow me</h3>
+                    <Col lg={4} md={6}>
+                        <p className="footer-column-label">Connect</p>
+                        <div className="footer-socials">
                         {socialLinks.map(({ name, url, label }, idx) => (
                             <a 
                                 key={`${name}-${idx}`}
-                                href={url} 
-                                className="text-white" 
+                                href={url}
+                                className="social-link"
                                 aria-label={label}
                                 rel="noopener noreferrer"
                                 target="_blank"
@@ -127,8 +126,20 @@ const Footer = ({ aboutLinks = [] }) => {
                                 {renderIcon(name)}
                             </a>
                         ))}
+                        </div>
+                        <div className="footer-licensing">
+                            <span>Content shared under open licences:</span>
+                            <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC-BY 4.0</a>
+                            <span aria-hidden="true">·</span>
+                            <a href="https://opensource.org/licenses/MIT" rel="noopener noreferrer" target="_blank">MIT</a>
+                        </div>
                     </Col>
                 </Row>
+                <div className="footer-rule" />
+                <div className="footer-signoff">
+                    <span>Museologi.st</span>
+                    <span>&copy; {currentYear} Daniel Pett</span>
+                </div>
             </Container>
         </footer>
     );

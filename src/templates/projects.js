@@ -25,9 +25,9 @@ const ProjectsPage = React.memo(({ data, pageContext }) => {
         date={null}
       />
       <Container>
-        <Row>
+        <Row className="g-4">
           <div className="col-12">
-            <p>
+            <p className="archive-intro">
               This page lists a selection of projects that I have worked on, as a leader, participant or advisor.
               Some of these projects are interlinked to each other.
             </p>

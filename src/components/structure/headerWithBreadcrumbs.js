@@ -14,8 +14,8 @@ const HeaderWithBreadcrumbs = ({
     children,
 }) => {
     return (
-        <Container className="mt-2 pt-2">
-            <Container fluid>
+        <Container className="page-heading">
+            <Container fluid className="px-0">
                 <Row className="mt-3">
                     <Col>
                         <Breadcrumbs breadcrumbs={breadcrumbs} />
@@ -23,13 +23,13 @@ const HeaderWithBreadcrumbs = ({
                 </Row>
                 <Row>
                     <Col>
-                        <h1 className="text-primary fw-bold">{title}</h1>
+                        <h1>{title}</h1>
                     </Col>
                 </Row>
                 {date && (
                     <Row>
                         <Col>
-                            <div className="text-primary small mb-2">
+                            <div className="page-meta">
                                 <time dateTime={date}>{date}</time>
                             </div>
                         </Col>
@@ -38,7 +38,7 @@ const HeaderWithBreadcrumbs = ({
                 {authors && (
                     <Row>
                         <Col>
-                            <div className="text-secondary text-danger small mb-1">
+                            <div className="page-authors">
                                 {Array.isArray(authors) ? authors.join(", ") : authors}
                             </div>
                         </Col>
@@ -48,7 +48,7 @@ const HeaderWithBreadcrumbs = ({
                     <Row>
                         <Col>
                             <div>
-                                <p className="text-dark small mb-2">Cite as: {citation}</p>
+                                <p className="page-citation">Cite as: {citation}</p>
                             </div>
                         </Col>
                     </Row>
@@ -56,7 +56,7 @@ const HeaderWithBreadcrumbs = ({
                 {role && (
                     <Row>
                         <Col>
-                            <Badge className="bg-dark p-2 my-1 mx-1" as="span">
+                            <Badge bg="dark" className="page-badge" as="span">
                                 Role(s): {role}
                             </Badge>
                         </Col>
@@ -65,7 +65,7 @@ const HeaderWithBreadcrumbs = ({
                 {institution && (
                     <Row>
                         <Col>
-                            <Badge className="bg-dark p-2 my-1 mx-1" as="span">
+                            <Badge bg="dark" className="page-badge" as="span">
                                 {institution}
                             </Badge>
                         </Col>
@@ -74,7 +74,7 @@ const HeaderWithBreadcrumbs = ({
                 {readingTime && (
                     <Row>
                         <Col>
-                            <div className="text-primary lead small">{readingTime}</div>
+                            <div className="page-meta">{readingTime}</div>
                         </Col>
                     </Row>
                 )}

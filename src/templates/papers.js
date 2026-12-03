@@ -24,7 +24,7 @@ const PapersPage = ({data, pageContext}) => {
                     />
             <Container >
                 <Row>
-                    <p>I have tried to reproduce much of my collaborative work
+                    <p className="archive-intro">I have tried to reproduce much of my collaborative work
                         as HTML pages, so that they are more accessible to a wider audience.
                         This is a list of papers I have written, or contributed to, in some way.
                         Some of are not yet available as HTML pages, but will be in the future.
@@ -32,7 +32,7 @@ const PapersPage = ({data, pageContext}) => {
                 </Row>
             </Container>
             <Container>
-                <Row>
+                <Row className="g-4">
                     {Posts}
                 </Row>
             </Container>

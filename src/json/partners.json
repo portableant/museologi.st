@@ -1,35 +1,35 @@
 [
   {
     "name": "The British Museum",
-    "logo": "../images/logos/british_museum.png"
+    "logo": "../images/logos/british_museum.svg"
   },
   {
     "name": "The Fitzwilliam Museum",
-    "logo": "../images/logos/fitzwilliam.png"
+    "logo": "../images/logos/fitzwilliam.svg"
   },
   {
     "name": "The University of Cambridge",
-    "logo": "../images/logos/cambridge_university.png"
+    "logo": "../images/logos/cambridge_university.svg"
   },
   {
     "name": "Dresdner Kleinwort Wasserstein",
-    "logo": "../images/logos/Dresdner-kleinwort.png"
+    "logo": "../images/logos/Dresdner-kleinwort.svg"
   },
   {
     "name": "Historic England",
-    "logo": "../images/logos/Historic_England_logo.png"
+    "logo": "../images/logos/Historic_England_logo.svg"
   },
   {
     "name": "British Telecom",
-    "logo": "../images/logos/british-telecom.png"
+    "logo": "../images/logos/british-telecom.svg"
   },
   {
     "name": "Open University",
-    "logo": "../images/logos/The_Open_University_logo.png"
+    "logo": "../images/logos/The_Open_University_logo.svg"
   },
   {
     "name": "St Edmund's College, Cambridge",
-    "logo": "../images/logos/St_Edmund's_College_crest.png"
+    "logo": "../images/logos/St_Edmund's_College_crest.svg"
   },
   {
     "name": "The University of Stirling",
@@ -37,6 +37,6 @@
   },
   {
     "name": "The Institute of Archaeology",
-    "logo": "../images/logos/ioa.png"
+    "logo": "../images/logos/ioa.svg"
   }
 ]

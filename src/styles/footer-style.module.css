@@ -1,19 +1,38 @@
 .footer {
-    padding-top: 10vh;
+    position: relative;
+    overflow: hidden;
+    padding: 0 0 2rem;
     font-size: 1rem;
-    background: #192036;
+    color: rgba(255, 255, 255, 0.66);
+    background: #07121f;
+}
+
+.footer::before {
+    position: absolute;
+    top: -12rem;
+    right: -10rem;
+    width: 32rem;
+    height: 32rem;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 107, 87, 0.18), transparent 68%);
+    content: "";
 }
 
 .footer li {
     list-style: none;
-    margin-left: -30px;
-    font-weight: 300;
+    margin: 0 0 0.55rem;
+    padding: 0;
+}
+
+.footer ul {
+    padding: 0;
 }
 .footer h3 {
-    font-size: 1.2rem;
-    font-weight: 300;
-    margin-bottom: 10px;
+    margin-bottom: 1.1rem;
     color: white;
+    font-family: "Sorts Mill Goudy", serif;
+    font-size: 1.8rem;
+    font-weight: 400;
 }
 .text-gray {
     color: gray;
@@ -25,5 +44,135 @@
     color: inherit;
 }
 .footer a:hover {
-    color: lightslategray;
+    color: #ff8b7b;
+}
+
+.footer :global(.footer-hero) {
+    position: relative;
+    padding: 5rem 0 4rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.footer :global(.footer-kicker) {
+    margin-bottom: 1rem;
+    color: #ff8b7b;
+    font-size: 0.68rem;
+    font-family: "public-sans", Arial, sans-serif;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.footer :global(.footer-hero h2) {
+    max-width: 850px;
+    margin: 0;
+    color: #fff;
+    font-family: "Sorts Mill Goudy", serif;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 400;
+    letter-spacing: -0.045em;
+    line-height: 0.98;
+}
+
+.footer :global(.footer-columns) {
+    padding: 4rem 0 2.5rem;
+}
+
+.footer :global(.footer-summary) {
+    max-width: 33rem;
+    margin: 0;
+    font-family: "Sorts Mill Goudy", Georgia, serif;
+    font-size: 1.08rem;
+    line-height: 1.75;
+}
+
+.footer :global(.footer-column-label) {
+    margin-bottom: 1.25rem;
+    color: #fff;
+    font-size: 0.72rem;
+    font-family: "public-sans", Arial, sans-serif;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.footer :global(.footer-nav li) {
+    font-family: "public-sans", Arial, sans-serif;
+    padding: 0.18rem 0;
+}
+
+.footer :global(.footer-nav a) {
+    display: inline-flex;
+    gap: 0.4rem;
+}
+
+.footer :global(.footer-nav a::before) {
+    color: #7a8cff;
+    content: "↗";
+}
+
+.footer :global(.footer-socials) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
+.footer :global(.social-link) {
+    display: inline-grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1rem;
+    transition: color 180ms ease, background 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.footer :global(.social-link:hover) {
+    color: #07121f;
+    background: #ff6b57;
+    border-color: #ff6b57;
+    transform: translateY(-3px);
+}
+
+.footer :global(.footer-licensing) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-top: 1.5rem;
+    color: rgba(255, 255, 255, 0.42);
+    font-size: 0.75rem;
+    font-family: "public-sans", Arial, sans-serif;
+}
+
+.footer :global(.footer-rule) {
+    height: 1px;
+    margin: 2rem 0 1.25rem;
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.footer :global(.footer-signoff) {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.44);
+    font-size: 0.78rem;
+    font-family: "public-sans", Arial, sans-serif;
+}
+
+.footer :global(.footer-signoff span:first-child) {
+    color: #fff;
+    font-weight: 700;
+}
+
+@media (max-width: 767.98px) {
+    .footer :global(.footer-hero) {
+        padding: 4rem 0 3rem;
+    }
+
+    .footer :global(.footer-signoff) {
+        flex-direction: column;
+    }
 }

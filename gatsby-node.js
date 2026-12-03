@@ -432,6 +432,22 @@ exports.createResolvers = ({createResolvers}) => {
 };
 
 exports.onCreateWebpackConfig = ({ stage, loaders, actions }) => {
+    actions.setWebpackConfig({
+        module: {
+            rules: [
+                {
+                    test: /bootstrap\.min\.css$/,
+                    enforce: "pre",
+                    use: [
+                        {
+                            loader: path.resolve(__dirname, "loaders/strip-source-map-loader.js"),
+                        },
+                    ],
+                },
+            ],
+        },
+    })
+
     if (stage === "build-html") {
         actions.setWebpackConfig({
             module: {
@@ -445,7 +461,7 @@ exports.onCreateWebpackConfig = ({ stage, loaders, actions }) => {
         })
     }
 
-    if (stage === "build-javascript") {
+    if (stage === "build-javascript" || stage === "develop") {
         actions.setWebpackConfig({
             devtool: false,
         })

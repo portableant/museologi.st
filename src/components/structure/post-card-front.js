@@ -1,6 +1,6 @@
 import React from "react";
 import PropTypes from "prop-types";
-import { Card, CardImg, CardBody, CardImgOverlay, CardTitle, CardText, Col } from "react-bootstrap";
+import { Card, Col } from "react-bootstrap";
 import { Link } from "gatsby";
 import { GatsbyImage, getImage } from "gatsby-plugin-image";
 
@@ -18,29 +18,26 @@ const PostCardFront = ({ post }) => {
     const image = getImage(featuredImg);
 
     return (
-        <Col md={4} className="mb-3">
-            <Card className="mx-3 border-0">
+        <Col lg={4} md={6} className="mb-4">
+            <Card className="content-card h-100 border-0">
                 {image ? (
-                    <CardImg
-                        as={GatsbyImage}
-                        className="img-fluid rounded-3"
-                        variant="top"
+                    <GatsbyImage
+                        className="content-card-image card-img-top"
                         image={image}
                         alt={title || "Post image"}
                     />
                 ) : (
-                    <div className="img-fluid rounded-3 bg-secondary" style={{ height: "200px" }} />
+                    <div className="content-card-image card-img-top bg-secondary" />
                 )}
-                <CardImgOverlay>
-                    <CardBody className="d-flex align-content-end flex-column justify-content-end">
-                        <Link to={slug} className="link-light text-decoration-none stretched-link">
-                            <CardTitle className="text-white fw-bold display-6 mb-3 mt-0">
-                                {trimTitle(title)}
-                            </CardTitle>
+                <Card.Body className="d-flex flex-column">
+                    <p className="card-date">{date}</p>
+                    <Card.Title as="h3">
+                        <Link to={slug} className="stretched-link">
+                            {trimTitle(title)}
                         </Link>
-                        <CardText className="text-white small">{date}</CardText>
-                    </CardBody>
-                </CardImgOverlay>
+                    </Card.Title>
+                    <span className="card-arrow" aria-hidden="true">↗</span>
+                </Card.Body>
             </Card>
         </Col>
     );

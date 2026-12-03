@@ -1,44 +1,29 @@
 import React from "react";
 import { Link } from "gatsby";
 import PropTypes from "prop-types";
+import { Container, Nav, Navbar } from "react-bootstrap";
 
 const NavBar = ({ siteTitle = "", menuLinks = [] }) => (
-    <header style={{ background: "#192036", marginBottom: "3rem" }}>
-        <nav
-            role="navigation"
-            aria-label="Site Navigation"
-            className="navbar navbar-expand-lg navbar-dark fixed-top"
-            style={{ background: "#192036", marginBottom: "1.45rem" }}
-        >
-            <div className="container-fluid">
-                <Link to="/" className="navbar-brand text-white">
-                    Daniel Pett - {siteTitle}
-                </Link>
-                <button
-                    className="navbar-toggler"
-                    type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#navbarSupportedContent"
-                    aria-controls="navbarSupportedContent"
-                    aria-expanded="false"
-                    aria-label="Toggle navigation"
-                >
-                    <span className="navbar-toggler-icon"></span>
-                </button>
-                <div className="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul className="navbar-nav ms-auto mb-2 mb-lg-0">
+    <header className="site-header">
+        <Navbar collapseOnSelect expand="lg" fixed="top" variant="dark" className="site-navbar">
+            <Container>
+                <Navbar.Brand as={Link} to="/" className="d-flex align-items-center gap-2">
+                    <span className="brand-mark" aria-hidden="true">M</span>
+                    <span>Daniel Pett <span className="brand-dot">/</span> {siteTitle}</span>
+                </Navbar.Brand>
+                <Navbar.Toggle aria-controls="primary-navigation" />
+                <Navbar.Collapse id="primary-navigation">
+                    <Nav className="ms-auto align-items-lg-center" aria-label="Site navigation">
                         {Array.isArray(menuLinks) &&
                             menuLinks.map(({ id, link, name }) => (
-                                <li className="nav-item" key={id}>
-                                    <Link className="nav-link text-white" to={link}>
-                                        {name}
-                                    </Link>
-                                </li>
+                                <Nav.Link as={Link} to={link} key={id}>
+                                    {name}
+                                </Nav.Link>
                             ))}
-                    </ul>
-                </div>
-            </div>
-        </nav>
+                    </Nav>
+                </Navbar.Collapse>
+            </Container>
+        </Navbar>
     </header>
 );
 

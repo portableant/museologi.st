@@ -1,26 +1,33 @@
 import React from 'react';
 import { useStaticQuery, graphql } from "gatsby";
-import { GatsbyImage, getImage } from "gatsby-plugin-image";
 import { Container, Col, Row } from "react-bootstrap";
 
 const Logos = ({ logos }) => (
-  <Container fluid className="bg-white my-3 py-3">
-    <Col md={10} className="mx-auto pt-2 my-4">
-      <h3 className="display-5 text-center fw-bold text-secondary">
-        Work, affiliations and collaborations
-      </h3>
-      <Row className="justify-content-center mb-2">
-        {logos.nodes.map(({ name, logo }, i) => (
-          <Col md={2} sm={2} className="text-center mx-4 my-4" key={name || i}>
-            <GatsbyImage
-              image={getImage(logo)}
+  <Container fluid className="partners-section">
+    <Container>
+      <div className="partners-heading">
+        <div>
+          <p className="section-eyebrow">Working across culture & technology</p>
+          <h2 className="partners-title">Affiliations & collaborations</h2>
+        </div>
+        <p className="partners-intro">
+          Research and delivery partnerships spanning museums, universities,
+          heritage organisations and digital innovation.
+        </p>
+      </div>
+      <Row className="partners-grid justify-content-center align-items-center g-4">
+        {logos.nodes.map(({ name, logo }) => (
+          <Col xl="auto" lg={3} md={4} sm={6} className="partner-logo" key={name}>
+            <img
+              src={logo.publicURL}
               alt={name}
-              className="img-fluid"
+              className={logo.extension === "png" ? "partner-logo-raster" : ""}
+              loading="lazy"
             />
           </Col>
         ))}
       </Row>
-    </Col>
+    </Container>
   </Container>
 );
 
@@ -31,14 +38,8 @@ const LogoComponent = () => {
         nodes {
           name
           logo {
-            childImageSharp {
-              gatsbyImageData(
-                placeholder: NONE
-                formats: [AUTO, WEBP]
-                transformOptions: { cropFocus: CENTER, fit: CONTAIN }
-                height: 100
-              )
-            }
+            publicURL
+            extension
           }
         }
       }

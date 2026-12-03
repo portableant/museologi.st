@@ -24,8 +24,8 @@ const LatestPosts = () => {
   const { allMarkdownRemark: { edges: posts } } = useStaticQuery(query);
 
   return (
-    <Container className="py-2 d-flex my-4">
-      <Row>
+    <Container className="px-0">
+        <Row className="g-4">
         {posts.map(({ node }) => (
           <PostCardFront key={node.id} post={node} />
         ))}

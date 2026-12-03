@@ -6,21 +6,26 @@ import BlogFrontPage from "../components/structure/blogFrontPage";
 import Logos from "../components/structure/logos";
 import LatestProjects from "../components/structure/projectsFrontPage";
 import LatestPapers from "../components/structure/papersFrontPage";
-import Hero from "../components/structure/bgImage";
 import HeroTop from "../components/structure/bgImageHeader";
 //import Video from "../components/elements/video";
 
 const sections = [
     {
         title: "Latest Projects",
+        eyebrow: "Making & researching",
+        link: "/projects/",
         Component: LatestProjects,
     },
     {
         title: "Latest Papers",
+        eyebrow: "Ideas in print",
+        link: "/papers/",
         Component: LatestPapers,
     },
     {
         title: "Latest Blog Posts",
+        eyebrow: "Notes from the field",
+        link: "/blog/",
         Component: BlogFrontPage,
     },
 ];
@@ -28,19 +33,26 @@ const sections = [
 const IndexPage = () => (
     <HomeLayout>
         <HeroTop />
-        {sections.map(({ title, Component }, idx) => (
-            <Container fluid className="bg-pastel py-3" key={title}>
-                <h2 className="display-6 text-center fw-bold text-secondary">{title}</h2>
-                <Component />
+        {sections.map(({ title, eyebrow, link, Component }, idx) => (
+            <Container
+                fluid
+                className={`content-section py-5 ${idx % 2 ? "content-section-alt" : ""}`}
+                key={title}
+            >
+                <Container>
+                    <div className="section-heading">
+                        <div>
+                            <p className="section-eyebrow">{eyebrow}</p>
+                            <h2>{title}</h2>
+                        </div>
+                        <a href={link} className="section-link">View all <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <Component />
+                </Container>
             </Container>
         ))}
         <Logos />
-        <Hero />
-        {/* 
-        <Container fluid className="px-0 py-0 mb-0 my-0">
-            <Video src="/video/welcomescreen.mp4" className="fullscreen" />
-        </Container>
-        */}
+
     </HomeLayout>
 );
 

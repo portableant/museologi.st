@@ -4,15 +4,439 @@
 
 
 body {
-    font-family: "public-sans", sans-serif;
-    font-size: 1.1rem;
+    font-family: "Sorts Mill Goudy", Georgia, serif;
+    font-size: 1.12rem;
     font-weight: 400;
-    background: white;
+    color: #101d2c;
+    background: #f7f8fc;
+}
+
+:root {
+    --font-serif: "Sorts Mill Goudy", Georgia, serif;
+    --font-sans: "public-sans", Arial, sans-serif;
+    --ink: #101d2c;
+    --paper: #f7f8fc;
+    --accent: #ff6b57;
+    --accent-soft: #7a8cff;
+    --muted: #667085;
+    --line: rgba(16, 29, 44, 0.14);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+main {
+    overflow: hidden;
+}
+
+a {
+    transition: color 180ms ease, opacity 180ms ease, transform 180ms ease;
+}
+
+.btn,
+.badge,
+.pagination,
+.page-meta,
+.page-authors,
+.page-citation,
+.page-badge {
+    font-family: var(--font-sans);
+}
+
+.site-header {
+    height: 76px;
+}
+
+.site-navbar {
+    min-height: 76px;
+    background: rgba(10, 24, 40, 0.96) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(14px);
+}
+
+.site-navbar .navbar-brand {
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.brand-mark {
+    display: inline-grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    color: var(--ink);
+    background: var(--accent);
+    font-family: "Sorts Mill Goudy", serif;
+    font-size: 1.2rem;
+    line-height: 1;
+    transform: rotate(-4deg);
+}
+
+.brand-dot {
+    color: var(--accent);
+    margin: 0 0.2rem;
+}
+
+.site-navbar .nav-link {
+    position: relative;
+    margin-left: 0.2rem;
+    padding: 0.65rem 0.75rem !important;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link[aria-current="page"] {
+    color: #fff;
+}
+
+.site-navbar .nav-link::after {
+    position: absolute;
+    right: 0.75rem;
+    bottom: 0.35rem;
+    left: 0.75rem;
+    height: 2px;
+    background: var(--accent);
+    content: "";
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 180ms ease;
+}
+
+.site-navbar .nav-link:hover::after,
+.site-navbar .nav-link[aria-current="page"]::after {
+    transform: scaleX(1);
+}
+
+.hero-home::after {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(10, 24, 40, 0.92) 0%, rgba(10, 24, 40, 0.62) 52%, rgba(10, 24, 40, 0.08) 100%),
+        linear-gradient(0deg, rgba(10, 24, 40, 0.4), transparent 45%);
+    content: "";
+}
+
+.hero-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.hero-eyebrow {
+    padding: 0.7rem 0.9rem !important;
+    color: var(--ink) !important;
+    background: var(--accent) !important;
+    border-radius: 0;
+    font-size: 0.72rem;
+    font-family: var(--font-sans);
+    font-weight: 800;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+}
+
+.hero-cta,
+.hero-cta-secondary {
+    padding: 0.85rem 1.25rem;
+    border: 2px solid var(--accent);
+    border-radius: 0;
+    font-size: 0.9rem;
+    font-family: var(--font-sans);
+    font-weight: 700;
+}
+
+.hero-cta {
+    color: var(--ink);
+    background: var(--accent);
+}
+
+.hero-cta:hover {
+    color: #fff;
+    background: var(--ink);
+    border-color: var(--ink);
+}
+
+.hero-cta-secondary {
+    color: #fff;
+    background: transparent;
+    border-color: rgba(255, 255, 255, 0.65);
+}
+
+.hero-cta-secondary:hover {
+    color: var(--ink);
+    background: #fff;
+    border-color: #fff;
+}
+
+.content-section {
+    background: var(--paper);
+}
+
+.content-section-alt {
+    background: #eef1fb;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-bottom: 2.25rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.section-eyebrow {
+    margin-bottom: 0.45rem;
+    color: #4657d4;
+    font-size: 0.72rem;
+    font-family: var(--font-sans);
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.section-heading h2,
+.partners-title {
+    margin: 0;
+    font-family: "Sorts Mill Goudy", serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 400;
+    letter-spacing: -0.035em;
+}
+
+.section-link {
+    flex: none;
+    padding-bottom: 0.25rem;
+    color: var(--ink);
+    border-bottom: 2px solid var(--ink);
+    font-size: 0.85rem;
+    font-family: var(--font-sans);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.section-link:hover {
+    color: #4657d4;
+    border-color: #4657d4;
+}
+
+.content-card {
+    overflow: hidden;
+    background: #fff;
+    border-radius: 0 !important;
+    box-shadow: 0 10px 30px rgba(23, 32, 35, 0.08);
+    transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.content-card:hover {
+    box-shadow: 0 20px 42px rgba(23, 32, 35, 0.16);
+    transform: translateY(-7px);
+}
+
+.content-card-image {
+    aspect-ratio: 16 / 10;
+    min-height: 210px;
+    object-fit: cover;
+}
+
+.content-card .card-body {
+    position: relative;
+    min-height: 210px;
+    padding: 1.6rem;
+}
+
+.content-card .card-date {
+    margin-bottom: 1rem;
+    color: var(--muted);
+    font-size: 0.72rem;
+    font-family: var(--font-sans);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.content-card .card-title {
+    padding-right: 1.5rem;
+    font-family: "Sorts Mill Goudy", serif;
+    font-size: 1.55rem;
+    font-weight: 400;
+    line-height: 1.12;
+}
+
+.content-card .card-title a {
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.card-arrow {
+    position: absolute;
+    right: 1.5rem;
+    bottom: 1.35rem;
+    display: grid;
+    width: 2rem;
+    height: 2rem;
+    place-items: center;
+    color: var(--ink);
+    background: var(--accent);
+    font-weight: 800;
+    transition: transform 180ms ease;
+}
+
+.content-card:hover .card-arrow {
+    transform: rotate(12deg);
+}
+
+.partners-section {
+    position: relative;
+    padding: 6rem 0;
+    color: #fff;
+    background: #0a1828;
+}
+
+.partners-section::before {
+    position: absolute;
+    top: 0;
+    right: 8%;
+    width: 30%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--accent), var(--accent-soft));
+    content: "";
+}
+
+.partners-heading {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.65fr);
+    gap: 4rem;
+    align-items: end;
+    margin-bottom: 3rem;
+}
+
+.partners-section .section-eyebrow {
+    color: #aeb8ff;
+}
+
+.partners-title {
+    max-width: 13ch;
+    color: #fff;
+}
+
+.partners-intro {
+    max-width: 38rem;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.62);
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.partners-grid {
+    row-gap: 2.5rem !important;
+}
+
+.partner-logo {
+    display: flex;
+    min-height: 96px;
+    padding: 0 1.25rem;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.82;
+    transition: opacity 200ms ease, transform 200ms ease;
+}
+
+.partner-logo:hover {
+    opacity: 1;
+    transform: translateY(-3px);
+}
+
+.partner-logo img {
+    display: block;
+    width: auto;
+    max-width: 170px;
+    max-height: 88px;
+}
+
+.partner-logo-raster {
+    filter: grayscale(1) brightness(0) invert(1);
+}
+
+@media (max-width: 767.98px) {
+    .partners-section {
+        padding: 4rem 0;
+    }
+
+    .partners-heading {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .partner-logo {
+        min-height: 82px;
+        padding: 0 0.75rem;
+    }
+
+    .partner-logo img {
+        max-width: 145px;
+        max-height: 72px;
+    }
+}
+
+.page-heading {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+}
+
+.page-heading h1 {
+    max-width: 18ch;
+    margin: 0.5rem 0 1rem;
+    font-family: "Sorts Mill Goudy", serif;
+    font-size: clamp(2.6rem, 6vw, 5.25rem);
+    font-weight: 400;
+    letter-spacing: -0.045em;
+    line-height: 0.98;
+}
+
+.page-meta,
+.page-authors,
+.page-citation {
+    color: var(--muted);
+    font-size: 0.82rem;
+}
+
+.page-badge {
+    margin: 0.25rem 0.5rem 0.25rem 0;
+    padding: 0.55rem 0.7rem;
+    border-radius: 0;
+}
+
+.archive-intro {
+    max-width: 760px;
+    margin-bottom: 2rem;
+    color: var(--muted);
+    font-size: 1.15rem;
+    font-family: var(--font-serif);
+    line-height: 1.7;
+}
+
+.post-body {
+    max-width: 850px;
+    margin: 0 auto 3rem;
+    font-size: 1.08rem;
+    font-family: var(--font-serif);
+    line-height: 1.8;
 }
 
 .post-body h2,
 .post-body h3,
 .post-body h4 {
+    font-family: var(--font-serif);
     font-weight: 700;
     font-size: 1.3rem;
 }
@@ -61,7 +485,7 @@ blockquote {
 }
 
 header {
-    margin-bottom: 2rem;
+    margin-bottom: 0;
 }
 
 figcaption {
@@ -73,7 +497,7 @@ figcaption {
 }
 
 .bg-pastel {
-    background: #9cc2cb24;
+    background: #eef1fb;
     padding: 1rem;
 }
 
@@ -148,13 +572,15 @@ nav.pagination {
     text-decoration: none;
 }
 .breadcrumb {
+    font-family: var(--font-sans);
     display: flex;
     flex-wrap: wrap;
     padding: 0.75rem 1rem;
     margin-bottom: 1rem;
     list-style: none;
-    background-color: #f8f9fa;
-    border-radius: 0.375rem;
+    padding-left: 0;
+    background-color: transparent;
+    border-radius: 0;
 }
 
 .breadcrumb-item {
@@ -185,9 +611,9 @@ nav.pagination {
 }
 
 .breadcrumb-item.active {
-    color: #800080;
+    color: #4657d4;
     text-decoration: underline;
-    text-decoration-color: #800080;
+    text-decoration-color: var(--accent);
     pointer-events: none;
     cursor: default;
 }

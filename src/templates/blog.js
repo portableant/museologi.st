@@ -28,7 +28,7 @@ const BlogPage = ({ data, pageContext }) => {
                         />
                 
                 <Container>
-                    <Row className="mt-4">
+                    <Row className="g-4 mt-4">
                         {posts}
                     </Row>
                 </Container>
