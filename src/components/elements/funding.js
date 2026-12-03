@@ -5,16 +5,29 @@ const Funding = ({ funders = [], grant_amount = "", grant_number = "" }) => {
     if ((!funders || !funders.length) && !grant_amount && !grant_number) return null
 
     return (
-        <div>
-            <h4 className="p-2">Funding</h4>
-            <ul>
-                {funders && funders.map((item, i) => (
-                    <li key={i}>{item}</li>
+        <section className="content-module">
+            <h4 className="content-module-title">Funding</h4>
+            <dl className="content-module-grid">
+                {funders && funders.map((item) => (
+                    <div key={item}>
+                        <dt>Funder</dt>
+                        <dd>{item}</dd>
+                    </div>
                 ))}
-                {grant_amount && <li>Grant amount: {grant_amount}</li>}
-                {grant_number && <li>Grant number: {grant_number}</li>}
-            </ul>
-        </div>
+                {grant_amount && (
+                    <div>
+                        <dt>Grant amount</dt>
+                        <dd>{grant_amount}</dd>
+                    </div>
+                )}
+                {grant_number && (
+                    <div>
+                        <dt>Grant number</dt>
+                        <dd>{grant_number}</dd>
+                    </div>
+                )}
+            </dl>
+        </section>
     )
 }
 

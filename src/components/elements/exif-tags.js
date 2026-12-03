@@ -132,13 +132,15 @@ const ExifTags = ({ imageData }) => {
     return usefulTags[key] || key
   }
 
-  if (loading) return <div>Loading EXIF data...</div>
+  if (loading) {
+    return <Container className="exif-tags-status">Reading camera data…</Container>
+  }
 
   return (
-    <Container>
-      <Row className="justify-content-center">
-        <Col md={8} className="mb-4">
-          <div className="exif-tags py-2">
+    <Container className="exif-section">
+      <Row>
+        <Col>
+          <div className="exif-tags">
             {Object.keys(exifData).length > 0 ? (
               <Accordion>
                 <Accordion.Item eventKey="0">
@@ -158,7 +160,7 @@ const ExifTags = ({ imageData }) => {
                 </Accordion.Item>
               </Accordion>
             ) : (
-              <Alert variant="info" className="mt-2">
+              <Alert variant="light" className="exif-empty">
                 No camera data available
               </Alert>
             )}

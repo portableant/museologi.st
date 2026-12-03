@@ -1,7 +1,6 @@
 import React from "react";
 import PropTypes from "prop-types";
 import Image from "react-bootstrap/Image";
-import Button from "react-bootstrap/Button";
 
 const FairData = ({
     zenodo_doi = "",
@@ -9,35 +8,33 @@ const FairData = ({
     project_website = "",
     deposited_archive = [],
 }) => (
-    <div>
+    <div className="project-details">
         {project_website && (
-            <div>
-                <p className="p-2">
-                    <Button href={project_website} variant="dark" className="text-white">
-                        Project website
-                    </Button>
-                </p>
-            </div>
+            <a href={project_website} className="section-link project-site-link">
+                Visit project website <span aria-hidden="true">↗</span>
+            </a>
         )}
 
         {deposited_archive && deposited_archive.length > 0 && (
-            <div>
-                <h4 className="p-2">Deposited archive</h4>
-                <p className="p-2">
-                    {deposited_archive.map((item, i) => (
-                        <span key={i}>
-                            {item.holder}, <a href={item.url}>{item.title}</a> DOI: {item.doi}
-                            {i < deposited_archive.length - 1 && <br />}
-                        </span>
+            <section className="content-module">
+                <h4 className="content-module-title">Deposited archive</h4>
+                <ul className="content-module-list">
+                    {deposited_archive.map((item) => (
+                        <li key={`${item.url}-${item.title}`}>
+                            <a href={item.url}>{item.title}</a>
+                            <span className="content-module-meta">
+                                {item.holder}{item.doi && ` · DOI: ${item.doi}`}
+                            </span>
+                        </li>
                     ))}
-                </p>
-            </div>
+                </ul>
+            </section>
         )}
 
         {(zenodo_doi || (github_repo && github_repo.length > 0)) && (
-            <div>
-                <h4 className="p-2">Data sources</h4>
-                <ul>
+            <section className="content-module">
+                <h4 className="content-module-title">Data sources</h4>
+                <ul className="content-module-list data-source-list">
                     {zenodo_doi && (
                         <li>
                             <a href={`https://doi.org/${zenodo_doi}`}>
@@ -48,13 +45,13 @@ const FairData = ({
                             </a>
                         </li>
                     )}
-                    {github_repo.map((item, i) => (
-                        <li key={i}>
+                    {github_repo.map((item) => (
+                        <li key={item.url}>
                             <a href={item.url}>{item.name}</a>
                         </li>
                     ))}
                 </ul>
-            </div>
+            </section>
         )}
     </div>
 );

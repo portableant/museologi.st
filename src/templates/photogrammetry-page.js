@@ -60,8 +60,8 @@ const PhotogrammetryPageTemplate = React.memo(({ data: { markdownRemark }, pageC
                     }))} />
             )}
 
-            <Container fluid className="bg-pastel">
-                <Container>
+            <Container fluid className="project-details-section">
+                <Container className="project-details-inner">
                     <FairData {...fairDataProps} />
                 </Container>
             </Container>

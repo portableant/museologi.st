@@ -100,8 +100,8 @@ const ProjectsPageTemplate = React.memo(({ data: { markdownRemark }, pageContext
             {frontmatter.vimeo && <Vimeo vimeo={frontmatter.vimeo} />}
             {frontmatter.audio && <PlyrAudio audio={frontmatter.audio} />}
 
-            <Container fluid className="bg-pastel" id="project">
-                <Container>
+            <Container fluid className="project-details-section" id="project">
+                <Container className="project-details-inner">
                     <FairData {...fairDataProps} />
                     <People {...peopleProps} />
                     {frontmatter.documents && <Documents documents={frontmatter.documents} />}
@@ -112,7 +112,7 @@ const ProjectsPageTemplate = React.memo(({ data: { markdownRemark }, pageContext
             </Container>
 
             {frontmatter.images && (
-                <Container fluid className="bg-dark mt-3 p-3 text-white">
+                <Container className="slideshow-section">
                     <SlideShow images={frontmatter.images} />
                 </Container>
             )}

@@ -3,14 +3,14 @@ import PropTypes from "prop-types";
 
 const ListSection = ({ title, items }) =>
     items && items.length > 0 && (
-        <>
-            <h4 className="my-2 p-2">{title}</h4>
-            <ul>
-                {items.map((item, i) => (
-                    <li key={i}>{item}</li>
+        <section className="content-module">
+            <h4 className="content-module-title">{title}</h4>
+            <ul className="content-module-list">
+                {items.map((item) => (
+                    <li key={item}>{item}</li>
                 ))}
             </ul>
-        </>
+        </section>
     );
 
 const Partners = ({ collaborators = [], partners = [] }) => (
@@ -21,8 +21,8 @@ const Partners = ({ collaborators = [], partners = [] }) => (
 );
 
 Partners.propTypes = {
-    collaborators: PropTypes.array,
-    partners: PropTypes.array,
+    collaborators: PropTypes.arrayOf(PropTypes.string),
+    partners: PropTypes.arrayOf(PropTypes.string),
 };
 
 export default Partners;

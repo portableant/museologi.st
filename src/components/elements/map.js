@@ -1,43 +1,56 @@
 import React from "react"
 import {MapContainer, TileLayer, Marker, Popup} from "react-leaflet"
-// import {useHasMounted} from "../../utils/use-has-mounted"
 import PropTypes from "prop-types";
 import 'leaflet/dist/leaflet.css';
 
 import L from 'leaflet';
 
-// delete L.Icon.Default.prototype._getIconUrl;
-//
-// L.Icon.Default.mergeOptions({
-//     iconRetinaUrl: require('leaflet/dist/images/marker-icon-2x.png').default,
-//     iconUrl: require('leaflet/dist/images/marker-icon.png').default,
-//     shadowUrl: require('leaflet/dist/images/marker-shadow.png').default
-// });
-
-
 const Map = ({geo_lon = 11.081284, geo_lat = 52.370216}) => {
-    const mapIcon = new L.Icon({
-        iconUrl: require('leaflet/dist/images/marker-icon.png').default,
+    const coordinateLabel = `${geo_lat.toFixed(5)}°, ${geo_lon.toFixed(5)}°`;
+    const mapIcon = L.divIcon({
+        className: "location-marker",
+        html: '<span aria-hidden="true"></span>',
+        iconSize: [28, 36],
+        iconAnchor: [14, 34],
+        popupAnchor: [0, -30],
     });
-    return (<div>
+
+    return (
+        <section className="location-module" aria-labelledby="location-heading">
+            <div className="location-heading">
+                <div>
+                    <p className="section-eyebrow">Geographic context</p>
+                    <h2 id="location-heading">Location</h2>
+                </div>
+                <p className="location-coordinates">{coordinateLabel}</p>
+            </div>
+            <div className="location-map">
                 <MapContainer
                     center={[geo_lat, geo_lon]}
-                    zoom={16}
-                    style={{height: "400px"}}
+                    zoom={15}
                     scrollWheelZoom={false}
-                    dragging={false}
+                    zoomControl={true}
                 >
                     <TileLayer
-                        attribution='&copy; <a href="http://osm.org/copyright">OpenStreetMap</a> contributors'
+                        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
                         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
                     />
                     <Marker position={[geo_lat, geo_lon]} icon={mapIcon}>
                         <Popup>
-                            Location associated
+                            Location associated with this page
                         </Popup>
                     </Marker>
                 </MapContainer>
-        </div>
+                <a
+                    className="location-external-link"
+                    href={`https://www.openstreetmap.org/?mlat=${geo_lat}&mlon=${geo_lon}#map=16/${geo_lat}/${geo_lon}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Open in OpenStreetMap <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
     )
 }
 

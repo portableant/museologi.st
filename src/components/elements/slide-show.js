@@ -6,16 +6,24 @@ import { GatsbyImage } from "gatsby-plugin-image";
 const SlideShow = ({ images = [] }) => (
     <div className="images-carousel">
         {images.length > 0 && (
-            <Carousel>
+            <Carousel
+                interval={null}
+                indicators={images.length > 1}
+                controls={images.length > 1}
+                aria-label="Project images"
+            >
                 {images.map((item, i) => (
-                    <Carousel.Item key={i}>
+                    <Carousel.Item className="images-carousel-item" key={item.caption || i}>
                         <GatsbyImage
+                            className="images-carousel-image"
                             image={item.image.childImageSharp.gatsbyImageData}
                             alt={item.caption || "Slide image"}
+                            objectFit="contain"
+                            objectPosition="center"
                         />
                         {item.caption && (
-                            <Carousel.Caption className="d-none d-lg-block">
-                                <h3>{item.caption}</h3>
+                            <Carousel.Caption>
+                                <p>{item.caption}</p>
                             </Carousel.Caption>
                         )}
                     </Carousel.Item>

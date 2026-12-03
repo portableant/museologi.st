@@ -1,19 +1,18 @@
 import React from "react";
 import PropTypes from "prop-types";
-import * as containerStyles from "../../styles/publications.module.css";
 
 const Publications = ({ publications = [] }) => {
     if (!Array.isArray(publications) || publications.length === 0) return null;
 
     return (
-        <div>
-            <h4 className="my-3 p-2">Publications</h4>
-            <ul className={containerStyles.publications}>
+        <section className="content-module">
+            <h4 className="content-module-title">Publications</h4>
+            <ul className="content-module-list publication-list">
                 {publications.map((item, i) => (
                     <li key={i}>{item}</li>
                 ))}
             </ul>
-        </div>
+        </section>
     );
 };
 

@@ -114,6 +114,8 @@ module.exports = {
                         /collapse/,
                         /collapsing/,
                         /fixed-top/,
+                        /leaflet/,
+                        /location-map/,
                         /^btn-/,
                         /carousel/, // Catch all for any carousel-related classes
                     ],

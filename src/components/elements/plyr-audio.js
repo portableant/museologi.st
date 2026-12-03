@@ -11,16 +11,17 @@ const Plyr = React.lazy(() =>
 
 function PlyrAudio({audio = []}) {
     const isSSR = typeof window === "undefined"
+    if (!Array.isArray(audio) || audio.length === 0) return null
+
     return (
-        <div>
-            {audio && audio.length > 0 && <>
-                <Container fluid className="bg-pastel p-3">
-                    <Container>
-                        <h3>Audio files</h3>
-                        <p>These are all CC-BY licensed.</p>
-                        <Row>
-                            {audio.map((item, i) => (
-                                <Col md={6} className="mb-3" key={i}>
+        <section className="audio-section">
+            <Container className="audio-section-inner">
+                        <p className="section-eyebrow">Listen</p>
+                        <h3 className="audio-section-title">Audio files</h3>
+                        <p className="audio-section-intro">These recordings are shared under CC-BY.</p>
+                        <Row className="g-4">
+                            {audio.map((item) => (
+                                <Col md={6} key={`${item.location}-${item.title}`}>
                                     {!isSSR && (
                                         <React.Suspense fallback={<div/>}>
                                             <Plyr source={
@@ -43,18 +44,25 @@ function PlyrAudio({audio = []}) {
                                             />
                                         </React.Suspense>
                                     )}
-                                    <p className="text-dark text-center mt-2">{item.title} - {item.author} ({item.project})</p>
+                                    <div className="audio-caption">
+                                        <strong>{item.title}</strong>
+                                        <span>{item.author}{item.project && ` · ${item.project}`}</span>
+                                    </div>
                                 </Col>
                             ))}
                         </Row>
-                    </Container>
-                </Container>
-            </>}
-        </div>)
+            </Container>
+        </section>)
 }
 
 PlyrAudio.propTypes = {
-    audio: PropTypes.array
+    audio: PropTypes.arrayOf(PropTypes.shape({
+        location: PropTypes.string.isRequired,
+        type: PropTypes.string.isRequired,
+        title: PropTypes.string.isRequired,
+        author: PropTypes.string,
+        project: PropTypes.string,
+    }))
 }
 
 export default PlyrAudio
