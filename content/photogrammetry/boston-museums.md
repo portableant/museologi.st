@@ -9,6 +9,16 @@ last_modified_at: 2026-05-13T23:21:06
 geo_lat: 42.339359
 geo_lon: -71.094292
 slug: /photogrammetry/boston-museums/
+glb:
+  - file: ../glb/boston/plaque.glb
+    title: "Plaque, Isabella Gardner Museum"
+  - file: ../glb/boston/nandi_bull.glb
+    title: "Nandi Bull, Boston Museum of Fine Art"
+    height: 835
+  - file: ../glb/boston/nimrud_panel.glb
+    title: "Nimrud Panel, Boston Museum of Fine Art"
+  - file: ../glb/boston/chinese_drum.glb
+    title: "Chinese Drum, Boston Museum of Fine Art"
 tags:
   - museums
   - USA
@@ -17,6 +27,3 @@ tags:
 ---
 A collection of models from Boston Museum of Fine Art and the Isabella Stewart Gardner Museums.
 
-<div class="ratio  ratio-1x1 mb-3">
-    <iframe title="A 3D model play list from Boston Museums" src="https://sketchfab.com/playlists/embed?collection=d5f0ab74fdfa4511a1137a8f7bb3b322&autostart=0"  allow="autoplay; fullscreen; vr" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-</div>

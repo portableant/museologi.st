@@ -36,28 +36,28 @@ tags:
   - last minute digital
 audio:
    - title: 1 - Mr Pinchy
-     location: /audio/mrPinchy.wav
-     type: audio/wav
+     location: /audio/mrPinchy.mp3
+     type: audio/mp3
      author: Abi Glen
      project: MIAB - Feast and Fast
    - title: "2 - Hares Roasting A Hunter: Narrative"
-     location: /audio/haresRoasting.wav
-     type: audio/wav
+     location: /audio/haresRoasting.mp3
+     type: audio/mp3
      author: Abi Glen
      project: MIAB - Feast and Fast
    - title: "3 - Hares Roasting A Hunter"
-     location: /audio/haresRoastingStory.wav
-     type: audio/wav  
+     location: /audio/haresRoastingStory.mp3
+     type: audio/mp3  
      author: Abi Glen
      project: MIAB - Feast and Fast
    - title: "4 - Fat Kitchen"
-     location: /audio/fatKitchen.wav
-     type: audio/wav  
+     location: /audio/fatKitchen.mp3
+     type: audio/mp3  
      author: Abi Glen
      project: 5 - MIAB - Feast and Fast
    - title: "Thin Kitchen"
-     location: /audio/thinKitchen.wav
-     type: audio/wav  
+     location: /audio/thinKitchen.mp3
+     type: audio/mp3  
      author: Abi Glen
      project: MIAB - Feast and Fast
 images:
