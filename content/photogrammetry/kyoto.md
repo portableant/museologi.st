@@ -9,6 +9,16 @@ background: ../images/backgrounds/kyoto.jpg
 geo_lat: 35.017693
 geo_lon: 135.763898
 slug: /photogrammetry/kyoto/
+glb:
+ -
+    file: ../glb/kyoto/pillar.glb
+    title: A Buddhist temple gate pillar 
+ -
+    file: ../glb/kyoto/bust.glb
+    title: Bust of Mr Kaichiro Hirai 
+ -
+    file: ../glb/kyoto/lion.glb
+    title: A lion sculpture from the World Peace Museum
 github_repo:
   - 
     url: https://github.com/portableant/buddhistPillar

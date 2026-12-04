@@ -11,7 +11,7 @@ geo_lon: 31.25
 slug: /photogrammetry/memphis-egypt
 glb: 
  -
-    file: ../glb/ramesses_ii.glb
+    file: ../glb/memphis/ramesses_ii.glb
     title: Ramesses II
     height: 10000
 tags:
