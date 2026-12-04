@@ -31,11 +31,19 @@ const ClientOnlyGLBViewer = ({ modelUrl, title, heightMm }) => {
         <Viewer
           modelUrl={modelUrl}
           title={title}
+          theme={{ accent: '#ff40ff' }}
           knownMaxDimensionMm={heightMm || null}
           initialTheme="light"
           enableDeepLink={false}
           enableTextureFilters={false}
-          enableAr={true}
+          enableAR={true}
+          logo={{
+    src: 'https://micropasts.org/static/a6f6fbeb8c296b607de13a09a47603a7/cbcd2/MP_SOCIALMEDIA.webp',
+    alt: 'MicroPasts',
+    href: 'https://micropasts.org/',
+    width: 36,
+    height: 36,
+  }}
         />
       ) : (
         <div role="status">Loading 3D Model Viewer...</div>
