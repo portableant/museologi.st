@@ -36,6 +36,3 @@ tags:
 
 A collection of scans from various Kyoto locations.
 
-<div class="ratio ratio-1x1 mb-3">
-    <iframe title="A 3D model playlist from Kyoto" src="https://sketchfab.com/playlists/embed?collection=1667f054351d4b18bf9840acccc05aca"  allow="autoplay; fullscreen; vr" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-</div>
