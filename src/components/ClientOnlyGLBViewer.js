@@ -33,7 +33,9 @@ const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
 
     import("@micropasts/glb-model-viewer")
       .then(({ ModelViewer }) => {
-        if (active) setViewer(() => ModelViewer);
+        if (active) {
+          setViewer(() => ModelViewer);
+        }
       })
       .catch(err => {
         if (!active) return;
@@ -52,8 +54,14 @@ const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
         <div role="alert">Error loading 3D Model Viewer.</div>
       ) : Viewer && selectedModel ? (
         <Viewer
+          key={selectedModel.modelUrl}
           {...selectedModel}
-          theme={{ accent: "#ff40ff" }}
+          theme={{
+            accent: "#ff6b57",
+            accentContrast: "#07121f",
+            focus: "#7a8cff",
+            surface: "#07121f",
+          }}
           initialTheme="light"
           initialBackground="#111827"
           enableDeepLink={false}

@@ -47,6 +47,10 @@ Remote model URLs remain supported and must allow CORS. For glTF files with
 separate textures or buffers, host those files together at a public URL.
 `GLBSection` used directly in a React page expects a public URL.
 
+The site locks `@micropasts/glb-model-viewer` to 1.0.35 and applies a small
+postinstall guard for viewer teardown. This prevents the package render loop
+from writing to a detached canvas during client-side navigation.
+
 ## Development and deployment
 
 The commands below have been tested with Node.js 20.20.2 and npm 10.8.2.
