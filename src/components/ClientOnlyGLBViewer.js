@@ -67,6 +67,7 @@ const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
           enableDeepLink={false}
           enableTextureFilters={false}
           enableAR
+          desktopRailControls={true}
           playlist={playlist.length > 1 ? playlist : undefined}
           showFilmstrip={playlist.length > 1}
           onSelectModel={playlist.length > 1
