@@ -15,14 +15,13 @@ tags:
   - photogrammetry
   - egypt
   - cairo
+glb:
+  - file: ../glb/emc/coloured_fragment_cairo_museum.glb
+    title: A coloured relief fragment
+  - file: ../glb/emc/relief_fragment_cairo_museum.glb
+    title: A relief fragment from Cairo Museum
+  - file: ../glb/emc/garlanded_cartonnage_with_coffin_base.glb
+    title: A garlanded cartonnage_with coffin base
 ---
 This collection of 3D scans was made during the second set of Fitzwilliam Museum collaborative work with the EMC.
 
-<div class="ratio ratio-1x1 mb-3">
-    <iframe 
-        title="A 3D model play list from the Egyptian Museum in Cairo"
-        src="https://sketchfab.com/playlists/embed?collection=845a8a23d4714dcc847a20fe2ff1da44"  
-        allow="autoplay; fullscreen; vr" 
-        mozallowfullscreen="true" 
-        webkitallowfullscreen="true"></iframe>
-</div>

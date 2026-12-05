@@ -11,10 +11,8 @@ if (!fs.existsSync(packageRoot)) {
   process.exit(0);
 }
 
-const unsafeExpression =
-  /\(\s*u\s*=\s*it\.current\s*\)\s*!=\s*null\s*&&\s*u\.dataset\.rendered\s*\|\|\s*\(\s*it\.current\.dataset\.rendered\s*=\s*"true"\s*\)/;
-const safeExpression =
-  "(u=it.current)!=null&&u.dataset&&(u.dataset.rendered||(u.dataset.rendered=\"true\"))";
+const unsafeAssignment =
+  /\|\|\s*\(\s*([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\.dataset\.rendered\s*=\s*"true"\s*\)/g;
 
 let patched = false;
 
@@ -24,12 +22,14 @@ for (const fileName of fs.readdirSync(packageRoot)) {
   const filePath = path.join(packageRoot, fileName);
   const source = fs.readFileSync(filePath, "utf8");
 
-  if (unsafeExpression.test(source)) {
-    fs.writeFileSync(
-      filePath,
-      source.replace(unsafeExpression, safeExpression),
-      "utf8"
-    );
+  const patchedSource = source.replace(
+    unsafeAssignment,
+    (_match, ref) =>
+      `||(${ref}!=null&&${ref}.dataset&&(${ref}.dataset.rendered="true"))`
+  );
+
+  if (patchedSource !== source) {
+    fs.writeFileSync(filePath, patchedSource, "utf8");
     patched = true;
   }
 }

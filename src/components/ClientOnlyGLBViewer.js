@@ -1,7 +1,10 @@
 import React, { useEffect, useMemo, useState } from "react";
+import { useLocation } from "@reach/router";
 import "@micropasts/glb-model-viewer/style.css";
 
 const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
+  const { pathname } = useLocation();
+  const [hasMounted, setHasMounted] = useState(false);
   const [Viewer, setViewer] = useState(null);
   const [error, setError] = useState(false);
   const playlist = useMemo(() => {
@@ -23,12 +26,12 @@ const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
   const selectedModel = playlist.find(model => model.modelUrl === selectedModelUrl) || playlist[0];
 
   useEffect(() => {
-    if (!playlist.some(model => model.modelUrl === selectedModelUrl)) {
-      setSelectedModelUrl(playlist[0]?.modelUrl);
-    }
-  }, [playlist, selectedModelUrl]);
+    setHasMounted(true);
+  }, []);
 
   useEffect(() => {
+    if (!hasMounted) return undefined;
+
     let active = true;
 
     import("@micropasts/glb-model-viewer")
@@ -46,13 +49,19 @@ const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
     return () => {
       active = false;
     };
-  }, []);
+  }, [hasMounted]);
+
+  useEffect(() => {
+    if (!playlist.some(model => model.modelUrl === selectedModelUrl)) {
+      setSelectedModelUrl(playlist[0]?.modelUrl);
+    }
+  }, [playlist, selectedModelUrl]);
 
   return (
-    <div style={{ width: "100%", height: "650px" }}>
+    <div key={pathname} style={{ width: "100%", height: "650px" }}>
       {error ? (
         <div role="alert">Error loading 3D Model Viewer.</div>
-      ) : Viewer && selectedModel ? (
+      ) : hasMounted && Viewer && selectedModel ? (
         <Viewer
           key={selectedModel.modelUrl}
           {...selectedModel}
@@ -67,7 +76,7 @@ const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
           enableDeepLink={false}
           enableTextureFilters={false}
           enableAR
-          desktopRailControls={true}
+          desktopRailControls
           playlist={playlist.length > 1 ? playlist : undefined}
           showFilmstrip={playlist.length > 1}
           onSelectModel={playlist.length > 1
