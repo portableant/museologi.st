@@ -9,6 +9,9 @@ featuredImg: ../images/backgrounds/jericho.jpg
 slug: /photogrammetry/jericho-skull/
 geo_lat: 51.519400
 geo_lon: -0.126924
+glb:
+  - file: ../glb/jericho/the_jericho_skull.glb
+    title: The Jericho Skull
 github_repo:
   -
     url: https://github.com/BritishMuseumDH/jerichoSkull
@@ -47,6 +50,4 @@ Weight: 3.4 kilograms
 
 Created from 138 photographs (Nikon D5100/ OnePlus3 mobile) and Photoscan by Daniel Pett.
 
-<div class="ratio ratio-1x1 mb-3">
-    <iframe title="A 3D model of the Jericho Skull"  src="https://sketchfab.com/models/bdcf4843e0964da2931aa7ab1fc1b99d/embed"  allow="autoplay; fullscreen; vr" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-</div>
+
