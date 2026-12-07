@@ -42,10 +42,15 @@ tags:
   - guerrilla
   - 3D
   - photogrammetry
+glb:
+  - file: ../glb/british-museum/nineveh/the_royal_lion_hunt_of_ashurbanipal.glb
+    title: "The royal lion hunt of Ashurbanipal"
+  - file: ../glb/british-museum/nineveh/the_siege_of_lachish.glb
+    title: "The siege of Lachish"
 ---
 This collection of 3D scans consists of the reliefs held within the British Museum's Assyrian galleries on the first floor.
 
 <div class="ratio  ratio-1x1 mb-3">
-  <iframe title="A 3D model playlist of scans of the Nineveh objects" src="https://sketchfab.com/playlists/embed?collection=466149797af64674b8de5b88b867ace6"  
+  <iframe title="A 3D model playlist of scans of the Nineveh objects" src="https://sketchfab.com/playlists/embed?collection=466149797af64674b8de5b88b867ace6"
     allow="autoplay; fullscreen; vr" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 </div>
