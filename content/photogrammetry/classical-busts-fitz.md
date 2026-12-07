@@ -21,6 +21,21 @@ tags:
   - archaeology
   - classics
   - photogrammetry
+glb:
+  - file: ../glb/cambridge/fitz/antinous.glb
+    title: "Antinous"
+  - file: ../glb/cambridge/fitz/sarcophagus_of_hunefer.glb
+    title: "Sarcophagus of Hunefer"
+  - file: ../glb/cambridge/fitz/limestone_false_door_of_hemi-ra.glb
+    title: "Limestone false door of Hemi-ra"
+  - file: ../glb/cambridge/fitz/torso_de_jeune_fille_rodin.glb
+    title: "Torso de jeune fille by Rodin"
+  - file: ../glb/cambridge/fitz/venus_verticordia.glb
+    title: "Venus Verticordia"
+  - file: ../glb/cambridge/fitz/vessel_lid_with_a_scarab.glb
+    title: "Vessel lid with a scarab"
+  - file: ../glb/cambridge/fitz/dionysus.glb
+    title: "Dionysus"
 ---
 
 This collection of 3D scans was created from the Fitzwilliam Museum's Classical Archaeology collection and 
@@ -28,6 +43,3 @@ was generated for integration within the Museum's revamped website, for use in
 the AHRC funded CEEF3D and Linking Islands of Data projects. Methodology varied 
 for these - photogrammetry for many, Artec Leo scanned for others.
 
-<div class="ratio ratio-1x1 my-3">
-  <iframe title="A 3D model play list from the Fitzwilliam Museum Classical Archaeology section" src="https://sketchfab.com/playlists/embed?collection=6dbffee912ad49fea843edaff090a1a0"  allow="autoplay; fullscreen; vr" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-</div>

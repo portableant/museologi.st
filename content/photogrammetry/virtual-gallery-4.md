@@ -77,8 +77,8 @@ glb:
     title: "Gayer-Anderson cat"
 ---
 
-This collection of 3D scans was created for the British Museum's Egyptian galleries.
+This collection of 3D scans was created for the British Museum's Egyptian galleries. It includes a variety of objects such as statues, sarcophagi, and offering tables, providing a virtual exploration of the museum's Egyptian collection. 
 
-<div class="ratio  ratio-1x1 mb-3">
-  <iframe title="A 3D model playlist of Egyptian objects" src="https://sketchfab.com/playlists/embed?collection=fe1114a036824f86adbe596215675d56"  allow="autoplay; fullscreen; vr" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-</div>
+Most objects were scanned in lunch breaks, before work and as a response to requests. The collection reflects a combination of planned documentation and opportunistic scanning, capturing the richness of the museum's Egyptian artifacts. It serves as a valuable resource for both researchers and enthusiasts interested in exploring the museum's collection in a digital format. 
+
+Sekhmet is one of the prominent figures in this collection, represented through multiple scans that highlight her significance in ancient Egyptian culture. The scans provide detailed views of her statues, allowing for an in-depth examination of the artistry and symbolism associated with this deity.

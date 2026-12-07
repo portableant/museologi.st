@@ -19,6 +19,13 @@ tags:
   - england
   - archaeology
   - classics
+glb:
+  - file: ../glb/cambridge/moca/head_from_a_bust_of_hadrian.glb
+    title: "Head from a bust of Hadrian"
+  - file: ../glb/cambridge/moca/terme_boxer.glb
+    title: "Terme Boxer"
+  - file: ../glb/cambridge/moca/a_cast_of_the_dying_gaul.glb
+    title: "A cast of the Dying Gaul"
 ---
 A collection of scans of the casts of the wonderful classical Archaeology building. Most of these were made during short 
 periods of time visiting their curator Susanne Turner to chat. The objects in this 
