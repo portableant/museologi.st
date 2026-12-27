@@ -17,39 +17,30 @@ github_repo:
     name: The Rosetta Stone
     license: CC-BY-NC-SA
     sketchfab: https://sketchfab.com/3d-models/the-rosetta-stone-1e03509704a3490e99a173e53b93e282
-    thumbnail:
   -
     url: https://github.com/BritishMuseumDH/sarcophagusBathtub
     name: Bathtub sarcophagus
     license: CC-BY-NC-SA
-    sketchfab: https://sketchfab.com/3d-models/sarcophagus-c0bf465753ef4a76b2aff585e14b28de
-    thumbnail:
   -
     url: https://github.com/BritishMuseumDH/prudhoeLionLeft
     name: The left Prudhoe Lion
     license: CC-BY-NC-SA
-    sketchfab: https://sketchfab.com/3d-models/the-left-prudhoe-lion-9ce750612c4e47daa11b5ce4656ad58e
-    thumbnail:
   -
     url: https://github.com/BritishMuseumDH/statueOfRy
     name: Statue of Roy
     license: CC-BY-NC-SA
-    sketchfab: https://sketchfab.com/3d-models/a-statue-of-roy-high-priest-of-amun-55fc3feb375842779c07c2a9b4b9f5ea
   -
     url: https://github.com/BritishMuseumDH/falseDoorOfPtahshepses
     name: False door of Ptahshepses
     license: CC-BY-NC-SA
-    sketchfab: https://sketchfab.com/3d-models/false-door-of-ptahshepses-482d017409764141accdbd257faf17b0
   -
     url: https://github.com/BritishMuseumDH/tableOfNesptah
     name: Table of Nesptah
     license: CC-BY-NC-SA
-    sketchfab: https://sketchfab.com/3d-models/offering-table-of-nesptah-41b4e7d9085b41788f96dbd85c41c0d3
   -
     url: https://github.com/BritishMuseumDH/amunRam
     name: Ram of Amun
     license: CC-BY-NC-SA
-    sketchfab: https://sketchfab.com/3d-models/statue-of-the-ram-of-amun-35d49b6d599045d6ba1dd41999b0012e
 tags:
   - egyptian
   - egypt
@@ -82,3 +73,5 @@ This collection of 3D scans was created for the British Museum's Egyptian galler
 Most objects were scanned in lunch breaks, before work and as a response to requests. The collection reflects a combination of planned documentation and opportunistic scanning, capturing the richness of the museum's Egyptian artifacts. It serves as a valuable resource for both researchers and enthusiasts interested in exploring the museum's collection in a digital format. 
 
 Sekhmet is one of the prominent figures in this collection, represented through multiple scans that highlight her significance in ancient Egyptian culture. The scans provide detailed views of her statues, allowing for an in-depth examination of the artistry and symbolism associated with this deity.
+
+The 3D scans in the viewer are optimised files for web viewing.
