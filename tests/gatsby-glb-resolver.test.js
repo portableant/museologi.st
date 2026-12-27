@@ -1,12 +1,13 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
 const path = require("node:path");
 const { createResolvers } = require("../gatsby-node");
 
 let resolver;
 createResolvers({
   createResolvers(resolvers) {
-    resolver = resolvers.MarkdownRemark.glbFiles.resolve;
+    resolver = resolvers.MarkdownRemark.glbUrls.resolve;
   }
 });
 
@@ -15,49 +16,43 @@ const source = glb => ({
   frontmatter: { glb }
 });
 
-test("resolves relative and /glb/ model paths to sourced files", async () => {
-  const file = { id: "model" };
-  const context = {
-    nodeModel: {
-      async findOne({ type, query }) {
-        assert.equal(type, "File");
-        assert.deepEqual(query.filter, {
-          sourceInstanceName: { eq: "glb" },
-          relativePath: { eq: "nested/model.glb" }
-        });
-        return file;
-      }
-    }
-  };
+test("resolves /glb/ model paths to static/glb permalink URLs", (t) => {
+  const expectedPath = path.resolve(__dirname, "../static/glb/nested/model.glb");
+  t.mock.method(fs, "existsSync", (filePath) => filePath === expectedPath);
+  t.mock.method(fs, "statSync", () => ({ isFile: () => true }));
 
   const models = [
-    { file: "../glb/nested/model.glb", title: "A", height: 10000 },
-    { file: "/glb/nested/model.glb", title: "B" }
+    { file: "/glb/nested/model.glb", title: "A", height: 10000 }
   ];
-  assert.deepEqual(await resolver(source(models), {}, context), [file, file]);
+  assert.deepEqual(resolver(source(models)), ["/glb/nested/model.glb"]);
 });
 
-test("leaves absent, remote and file-less entries untouched", async () => {
-  assert.equal(await resolver(source(null), {}, {}), null);
-  assert.equal(await resolver(source([]), {}, {}), null);
+test("leaves absent, remote and non-/glb/ entries untouched", () => {
+  assert.equal(resolver(source(null)), null);
+  assert.equal(resolver(source([])), null);
   assert.deepEqual(
-    await resolver(source([
+    resolver(source([
       { file: "https://example.org/model.glb" },
       { file: "/other/model.glb" },
       { title: "No file" }
-    ]), {}, {}),
+    ])),
     [null, null, null]
   );
 });
 
-test("reports missing files and paths escaping the model directory", async () => {
-  const context = { nodeModel: { findOne: async () => null } };
-  await assert.rejects(
-    resolver(source([{ file: "../glb/missing.glb" }]), {}, context),
-    /GLB model not found/
+test("reports missing files, relative paths, and paths escaping static/glb", (t) => {
+  t.mock.method(fs, "existsSync", () => false);
+
+  assert.throws(
+    () => resolver(source([{ file: "/glb/missing.glb" }])),
+    /GLB model not found in static\/glb/
   );
-  await assert.rejects(
-    resolver(source([{ file: "/glb/../other.glb" }]), {}, context),
-    /must stay within content\/glb/
+  assert.throws(
+    () => resolver(source([{ file: "../glb/nested/model.glb" }])),
+    /must live in static\/glb and use a \/glb\/ path/
+  );
+  assert.throws(
+    () => resolver(source([{ file: "/glb/../other.glb" }])),
+    /must stay within static\/glb/
   );
 });

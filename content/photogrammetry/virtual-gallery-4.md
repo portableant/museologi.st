@@ -50,22 +50,24 @@ tags:
   - 3D
   - VR
 glb:
-  - file: ../glb/british-museum/egypt/the_left_prudhoe_lion.glb
+  - file: /glb/british-museum/egypt/the_left_prudhoe_lion.glb
     title: "The left Prudhoe Lion"
-  - file: ../glb/british-museum/egypt/a_statue_of_sekhmet.glb
+  - file: /glb/british-museum/egypt/a_statue_of_sekhmet.glb
     title: "A statue of Sekhmet"
-  - file: ../glb/british-museum/egypt/statue_of_the_ram_of_amun.glb
+  - file: /glb/british-museum/egypt/statue_of_the_ram_of_amun.glb
     title: "Statue of the Ram of Amun"
-  - file: ../glb/british-museum/egypt/false_door_of_ptahshepses.glb
+  - file: /glb/british-museum/egypt/false_door_of_ptahshepses.glb
     title: "False door of Ptahshepses"
-  - file: ../glb/british-museum/egypt/the_right_prudhoe_lion.glb
+  - file: /glb/british-museum/egypt/the_right_prudhoe_lion.glb
     title: "The right Prudhoe Lion"
-  - file: ../glb/british-museum/egypt/granodiorite_statue_of_sekhmet_standing.glb
+  - file: /glb/british-museum/egypt/granodiorite_statue_of_sekhmet_standing.glb
     title: "Granodiorite statue of Sekhmet standing"
-  - file: ../glb/british-museum/egypt/sekhmet.glb
+  - file: /glb/british-museum/egypt/sekhmet.glb
     title: "Sekhmet"
-  - file: ../glb/british-museum/egypt/gayer_anderson_cat_draft.glb
+  - file: /glb/british-museum/egypt/gayer_anderson_cat_draft.glb
     title: "Gayer-Anderson cat"
+  - file: /glb/british-museum/egypt/the_rosetta_stone.glb
+    title: "The Rosetta Stone"
 ---
 
 This collection of 3D scans was created for the British Museum's Egyptian galleries. It includes a variety of objects such as statues, sarcophagi, and offering tables, providing a virtual exploration of the museum's Egyptian collection. 

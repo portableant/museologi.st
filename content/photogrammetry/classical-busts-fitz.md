@@ -22,19 +22,19 @@ tags:
   - classics
   - photogrammetry
 glb:
-  - file: ../glb/cambridge/fitz/antinous.glb
+  - file: /glb/cambridge/fitz/antinous.glb
     title: "Antinous"
-  - file: ../glb/cambridge/fitz/sarcophagus_of_hunefer.glb
+  - file: /glb/cambridge/fitz/sarcophagus_of_hunefer.glb
     title: "Sarcophagus of Hunefer"
-  - file: ../glb/cambridge/fitz/limestone_false_door_of_hemi-ra.glb
+  - file: /glb/cambridge/fitz/limestone_false_door_of_hemi-ra.glb
     title: "Limestone false door of Hemi-ra"
-  - file: ../glb/cambridge/fitz/torso_de_jeune_fille_rodin.glb
+  - file: /glb/cambridge/fitz/torso_de_jeune_fille_rodin.glb
     title: "Torso de jeune fille by Rodin"
-  - file: ../glb/cambridge/fitz/venus_verticordia.glb
+  - file: /glb/cambridge/fitz/venus_verticordia.glb
     title: "Venus Verticordia"
-  - file: ../glb/cambridge/fitz/vessel_lid_with_a_scarab.glb
+  - file: /glb/cambridge/fitz/vessel_lid_with_a_scarab.glb
     title: "Vessel lid with a scarab"
-  - file: ../glb/cambridge/fitz/dionysus.glb
+  - file: /glb/cambridge/fitz/dionysus.glb
     title: "Dionysus"
 ---
 

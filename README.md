@@ -29,23 +29,23 @@ import GLBSection from "../components/structure/GLBSection";
 ```
 
 Photogrammetry pages display models when their Markdown frontmatter contains
-a `glb` list. Put local standalone GLB files in `content/glb`, and refer to
-them with a path relative to the Markdown file, or with `/glb/` followed by
-their path within that directory. `title` labels the viewer and the optional
-`height` is the physical height of the object in millimetres, used to
-calibrate the viewer's scale bar and measurements:
+a `glb` list. Put local standalone GLB files in `static/glb`, and refer to
+them with `/glb/` followed by their path within that directory. `title` labels
+the viewer and the optional `height` is the physical height of the object in
+millimetres, used to calibrate the viewer's scale bar and measurements:
 
 ```yaml
 glb:
-  - file: ../glb/model.glb
+  - file: /glb/model.glb
     title: Model title
     height: 10000
 ```
 
-Gatsby publishes referenced files to its generated `public/static` directory.
-Remote model URLs remain supported and must allow CORS. For glTF files with
-separate textures or buffers, host those files together at a public URL.
-`GLBSection` used directly in a React page expects a public URL.
+Gatsby copies files in `static/glb` verbatim to `public/glb`, giving each model
+a stable permalink at `/glb/<path>`. Remote model URLs remain supported and
+must allow CORS. For glTF files with separate textures or buffers, host those
+files together at a public URL. `GLBSection` used directly in a React page
+expects a public URL.
 
 The site locks `@micropasts/glb-model-viewer` to 1.0.35 and applies a small
 postinstall guard for viewer teardown. This prevents the package render loop

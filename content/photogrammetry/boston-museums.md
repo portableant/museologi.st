@@ -10,14 +10,14 @@ geo_lat: 42.339359
 geo_lon: -71.094292
 slug: /photogrammetry/boston-museums/
 glb:
-  - file: ../glb/boston/plaque.glb
+  - file: /glb/boston/plaque.glb
     title: "Plaque, Isabella Gardner Museum"
-  - file: ../glb/boston/nandi_bull.glb
+  - file: /glb/boston/nandi_bull.glb
     title: "Nandi Bull, Boston Museum of Fine Art"
     height: 835
-  - file: ../glb/boston/nimrud_panel.glb
+  - file: /glb/boston/nimrud_panel.glb
     title: "Nimrud Panel, Boston Museum of Fine Art"
-  - file: ../glb/boston/chinese_drum.glb
+  - file: /glb/boston/chinese_drum.glb
     title: "Chinese Drum, Boston Museum of Fine Art"
 tags:
   - museums

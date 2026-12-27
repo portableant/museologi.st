@@ -43,9 +43,9 @@ tags:
   - 3D
   - photogrammetry
 glb:
-  - file: ../glb/british-museum/nineveh/the_royal_lion_hunt_of_ashurbanipal.glb
+  - file: /glb/british-museum/nineveh/the_royal_lion_hunt_of_ashurbanipal.glb
     title: "The royal lion hunt of Ashurbanipal"
-  - file: ../glb/british-museum/nineveh/the_siege_of_lachish.glb
+  - file: /glb/british-museum/nineveh/the_siege_of_lachish.glb
     title: "The siege of Lachish"
 ---
 This collection of 3D scans consists of the reliefs held within the British Museum's Assyrian galleries on the first floor.

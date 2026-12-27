@@ -16,11 +16,11 @@ tags:
   - egypt
   - cairo
 glb:
-  - file: ../glb/emc/coloured_fragment_cairo_museum.glb
+  - file: /glb/emc/coloured_fragment_cairo_museum.glb
     title: A coloured relief fragment
-  - file: ../glb/emc/relief_fragment_cairo_museum.glb
+  - file: /glb/emc/relief_fragment_cairo_museum.glb
     title: A relief fragment from Cairo Museum
-  - file: ../glb/emc/garlanded_cartonnage_with_coffin_base.glb
+  - file: /glb/emc/garlanded_cartonnage_with_coffin_base.glb
     title: A garlanded cartonnage_with coffin base
 ---
 This collection of 3D scans was made during the second set of Fitzwilliam Museum collaborative work with the EMC.

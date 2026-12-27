@@ -10,23 +10,23 @@ geo_lat: 40.779437
 geo_lon: -73.963244
 slug: /photogrammetry/the-met-nyc/
 glb:
-  - file: ../glb/met/attic_marble_lion.glb
+  - file: /glb/met/attic_marble_lion.glb
     title: "A marble lion from Attica"
-  - file: ../glb/met/hathor.glb
+  - file: /glb/met/hathor.glb
     title: "Head of Hathor"
-  - file: ../glb/met/head_and_shoulders_of_a_sphinx_of_hatshepsut-2.glb
+  - file: /glb/met/head_and_shoulders_of_a_sphinx_of_hatshepsut-2.glb
     title: "Head and shoulders of Hatshepsut"
-  - file: ../glb/met/panther_and_cubs.glb
+  - file: /glb/met/panther_and_cubs.glb
     title: "Panther and cubs sculpture"
-  - file: ../glb/met/recumbent_lion.glb
+  - file: /glb/met/recumbent_lion.glb
     title: "A recumbent lion"
-  - file:  ../glb/met/six_apostles_from_retable.glb
+  - file: /glb/met/six_apostles_from_retable.glb
     title: "Six apostles from a retable"
-  - file: ../glb/met/marble_head_of_herakles.glb
+  - file: /glb/met/marble_head_of_herakles.glb
     title: "Marble head of Herakles"
-  - file: ../glb/met/lintel_of_amenemhat_i_and_deities.glb
+  - file: /glb/met/lintel_of_amenemhat_i_and_deities.glb
     title: "Lintel of Amenemhat I and deities"
-  - file: ../glb/met/marble_head_of_an_old_fisherman.glb
+  - file: /glb/met/marble_head_of_an_old_fisherman.glb
     title: "Marble head of an old fisherman"
 tags:
   - museums

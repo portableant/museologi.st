@@ -440,14 +440,6 @@ module.exports = {
         {
             resolve: `gatsby-source-filesystem`,
             options: {
-                name: `glb`,
-                path: `${__dirname}/content/glb`,
-            },
-            __key: "glb"
-        },
-        {
-            resolve: `gatsby-source-filesystem`,
-            options: {
                 name: `about`,
                 path: `${__dirname}/content/about-me`,
             },

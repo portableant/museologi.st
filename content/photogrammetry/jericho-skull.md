@@ -10,7 +10,7 @@ slug: /photogrammetry/jericho-skull/
 geo_lat: 51.519400
 geo_lon: -0.126924
 glb:
-  - file: ../glb/jericho/the_jericho_skull.glb
+  - file: /glb/jericho/the_jericho_skull.glb
     title: The Jericho Skull
 github_repo:
   -

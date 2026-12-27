@@ -11,7 +11,7 @@ import HeaderWithBreadcrumbs from "../components/structure/headerWithBreadcrumbs
 import GLBSection from "../components/structure/GLBSection";
 
 const PhotogrammetryPageTemplate = React.memo(({ data: { markdownRemark }, pageContext }) => {
-    const { frontmatter, glbFiles, html } = markdownRemark;
+    const { frontmatter, glbUrls, html } = markdownRemark;
     const isSSR = typeof window === "undefined";
     const breadcrumb = pageContext?.breadcrumb;
 
@@ -48,16 +48,21 @@ const PhotogrammetryPageTemplate = React.memo(({ data: { markdownRemark }, pageC
 
             {frontmatter.glb && frontmatter.glb.length > 0 && (
                 <GLBSection models={frontmatter.glb
-                    .filter(model => model && model.file)
                     .map((model, idx) => ({
-                        url: glbFiles?.[idx]?.publicURL
-                            ? glbFiles[idx].publicURL
-                            : model.file.startsWith("/") && !model.file.startsWith("//")
-                            ? withPrefix(model.file)
-                            : model.file,
-                        title: model.title || frontmatter.title,
-                        height: model.height
-                    }))} />
+                        model,
+                        resolvedUrl: glbUrls?.[idx]
+                    }))
+                    .filter(({ model }) => model && model.file)
+                    .map(({ model, resolvedUrl }) => {
+                        const fileUrl = resolvedUrl || model.file;
+                        return {
+                            url: fileUrl.startsWith("/") && !fileUrl.startsWith("//")
+                                ? withPrefix(fileUrl)
+                                : fileUrl,
+                            title: model.title || frontmatter.title,
+                            height: model.height
+                        };
+                    })} />
             )}
 
             <Container fluid className="project-details-section">
@@ -94,9 +99,7 @@ export const pageQuery = graphql`
                     height
                 }
             }
-            glbFiles {
-                publicURL
-            }
+            glbUrls
         }
     }
 `;

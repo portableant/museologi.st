@@ -11,13 +11,13 @@ geo_lon: 135.763898
 slug: /photogrammetry/kyoto/
 glb:
  -
-    file: ../glb/kyoto/pillar.glb
+    file: /glb/kyoto/pillar.glb
     title: A Buddhist temple gate pillar 
  -
-    file: ../glb/kyoto/bust.glb
+    file: /glb/kyoto/bust.glb
     title: Bust of Mr Kaichiro Hirai 
  -
-    file: ../glb/kyoto/lion.glb
+    file: /glb/kyoto/lion.glb
     title: A lion sculpture from the World Peace Museum
 github_repo:
   - 

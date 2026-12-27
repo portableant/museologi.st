@@ -360,7 +360,7 @@ exports.createSchemaCustomization = ({actions}) => {
     type MarkdownRemark implements Node {
       frontmatter: Frontmatter
       featuredImg: File @link(from: "featuredImg___NODE")
-      glbFiles: [File]
+      glbUrls: [String]
     }
     type Frontmatter {
       title: String!
@@ -377,54 +377,40 @@ exports.createSchemaCustomization = ({actions}) => {
 }
 
 exports.createResolvers = ({createResolvers}) => {
-    const glbDir = path.resolve(__dirname, "content/glb");
+    const glbDir = path.resolve(__dirname, "static/glb");
 
-    const resolveModelFile = async (modelUrl, markdownPath, context) => {
-        let modelPath;
-        if (modelUrl.startsWith("/glb/")) {
-            modelPath = path.resolve(glbDir, modelUrl.slice("/glb/".length));
-        } else if (modelUrl.startsWith("./") || modelUrl.startsWith("../")) {
-            modelPath = path.resolve(path.dirname(markdownPath), modelUrl);
-        } else {
+    const resolveModelUrl = (modelUrl) => {
+        if (modelUrl.startsWith("./") || modelUrl.startsWith("../")) {
+            throw new Error(`Local GLB models must live in static/glb and use a /glb/ path: ${modelUrl}`);
+        }
+        if (!modelUrl.startsWith("/glb/")) {
             return null;
         }
 
+        const modelPath = path.resolve(glbDir, modelUrl.slice("/glb/".length));
         const relativePath = path.relative(glbDir, modelPath);
-        if (relativePath === ".." || relativePath.startsWith(`..${path.sep}`) || path.isAbsolute(relativePath)) {
-            if (modelUrl.startsWith("/glb/")) {
-                throw new Error(`GLB model path must stay within content/glb: ${modelUrl}`);
-            }
-            return null;
+        if (!relativePath || relativePath === ".." || relativePath.startsWith(`..${path.sep}`) || path.isAbsolute(relativePath)) {
+            throw new Error(`GLB model path must stay within static/glb: ${modelUrl}`);
         }
 
-        const file = await context.nodeModel.findOne({
-            type: "File",
-            query: {
-                filter: {
-                    sourceInstanceName: {eq: "glb"},
-                    relativePath: {eq: relativePath.split(path.sep).join("/")}
-                }
-            }
-        });
-        if (!file) {
-            throw new Error(`GLB model not found in content/glb: ${modelUrl}`);
+        if (!fs.existsSync(modelPath) || !fs.statSync(modelPath).isFile()) {
+            throw new Error(`GLB model not found in static/glb: ${modelUrl}`);
         }
-        return file;
+
+        return `/glb/${relativePath.split(path.sep).join("/")}`;
     };
 
     createResolvers({
         MarkdownRemark: {
-            glbFiles: {
-                async resolve(source, args, context) {
+            glbUrls: {
+                resolve(source) {
                     const models = source.frontmatter?.glb;
                     if (!models || models.length === 0) {
                         return null;
                     }
-                    return Promise.all(models.map(model =>
-                        model?.file
-                            ? resolveModelFile(model.file, source.fileAbsolutePath, context)
-                            : null
-                    ));
+                    return models.map(model =>
+                        model?.file ? resolveModelUrl(model.file) : null
+                    );
                 }
             }
         }
