@@ -77,6 +77,7 @@ const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
           enableTextureFilters={false}
           enableAR
           desktopRailControls
+          initialTitleCardCollapsed={true}
           playlist={playlist.length > 1 ? playlist : undefined}
           showFilmstrip={playlist.length > 1}
           onSelectModel={playlist.length > 1

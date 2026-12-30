@@ -5,3 +5,4 @@ public
 .DS_Store
 .vscode
 workspace.xml
+.npmrc
