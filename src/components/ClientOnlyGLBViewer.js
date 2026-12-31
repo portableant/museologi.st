@@ -1,12 +1,27 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { useLocation } from "@reach/router";
 import "@micropasts/glb-model-viewer/style.css";
 
+const VIEWER_THEME = {
+  accent: "#ff6b57",
+  accentContrast: "#07121f",
+  focus: "#7a8cff",
+  surface: "#07121f",
+};
+
+const VIEWER_LOGO = {
+  src: "https://micropasts.org/static/a6f6fbeb8c296b607de13a09a47603a7/cbcd2/MP_SOCIALMEDIA.webp",
+  alt: "MicroPasts",
+  href: "https://micropasts.org/",
+  width: 36,
+  height: 36,
+};
+
 const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
   const { pathname } = useLocation();
-  const [hasMounted, setHasMounted] = useState(false);
   const [Viewer, setViewer] = useState(null);
   const [error, setError] = useState(false);
+
   const playlist = useMemo(() => {
     const sourceModels = models.length > 0
       ? models
@@ -22,16 +37,18 @@ const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
         knownMaxDimensionMm: model.height || null,
       }));
   }, [models, modelUrl, title, heightMm]);
-  const [selectedModelUrl, setSelectedModelUrl] = useState(playlist[0]?.modelUrl);
-  const selectedModel = playlist.find(model => model.modelUrl === selectedModelUrl) || playlist[0];
 
-  useEffect(() => {
-    setHasMounted(true);
+  const [selectedModelUrl, setSelectedModelUrl] = useState(playlist[0]?.modelUrl);
+  const selectedModel =
+    playlist.find(model => model.modelUrl === selectedModelUrl) || playlist[0];
+
+  const handleSelectModel = useCallback(model => {
+    if (model?.modelUrl) {
+      setSelectedModelUrl(model.modelUrl);
+    }
   }, []);
 
   useEffect(() => {
-    if (!hasMounted) return undefined;
-
     let active = true;
 
     import("@micropasts/glb-model-viewer")
@@ -49,7 +66,7 @@ const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
     return () => {
       active = false;
     };
-  }, [hasMounted]);
+  }, []);
 
   useEffect(() => {
     if (!playlist.some(model => model.modelUrl === selectedModelUrl)) {
@@ -57,20 +74,18 @@ const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
     }
   }, [playlist, selectedModelUrl]);
 
+  const hasPlaylist = playlist.length > 1;
+
   return (
     <div key={pathname} style={{ width: "100%", height: "650px" }}>
       {error ? (
         <div role="alert">Error loading 3D Model Viewer.</div>
-      ) : hasMounted && Viewer && selectedModel ? (
+      ) : Viewer && selectedModel ? (
         <Viewer
-          key={selectedModel.modelUrl}
-          {...selectedModel}
-          theme={{
-            accent: "#ff6b57",
-            accentContrast: "#07121f",
-            focus: "#7a8cff",
-            surface: "#07121f",
-          }}
+          modelUrl={selectedModel.modelUrl}
+          title={selectedModel.title}
+          knownMaxDimensionMm={selectedModel.knownMaxDimensionMm}
+          theme={VIEWER_THEME}
           initialTheme="light"
           initialBackground="#111827"
           enableDeepLink={false}
@@ -78,18 +93,10 @@ const ClientOnlyGLBViewer = ({ models = [], modelUrl, title, heightMm }) => {
           enableAR
           desktopRailControls
           initialTitleCardCollapsed={true}
-          playlist={playlist.length > 1 ? playlist : undefined}
-          showFilmstrip={playlist.length > 1}
-          onSelectModel={playlist.length > 1
-            ? model => setSelectedModelUrl(model.modelUrl)
-            : undefined}
-          logo={{
-            src: "https://micropasts.org/static/a6f6fbeb8c296b607de13a09a47603a7/cbcd2/MP_SOCIALMEDIA.webp",
-            alt: "MicroPasts",
-            href: "https://micropasts.org/",
-            width: 36,
-            height: 36,
-          }}
+          playlist={hasPlaylist ? playlist : undefined}
+          showFilmstrip={hasPlaylist}
+          onSelectModel={hasPlaylist ? handleSelectModel : undefined}
+          logo={VIEWER_LOGO}
         />
       ) : (
         <div role="status">Loading 3D Model Viewer...</div>
