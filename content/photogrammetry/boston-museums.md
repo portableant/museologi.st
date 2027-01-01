@@ -25,5 +25,5 @@ tags:
   - 3D
   - scanning
 ---
-A collection of models from Boston Museum of Fine Art and the Isabella Stewart Gardner Museums.
+A collection of models from Boston Museum of Fine Art and the Isabella Stewart Gardner Museums. These were all scanned with either an iphone or a motorola edge camera phone, processed in Reality Capture when home from holiday. Everything is a bit rough and ready.
 

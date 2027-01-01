@@ -35,6 +35,6 @@ tags:
   - scanning
   - Egypt
 ---
-A collection of models from the Metropolitan Museum of Art, New York City.
+A collection of models from the Metropolitan Museum of Art, New York City. These were all photographed whilst waiting for my mother to turn up for us to look round. They are all optimised for web viewing, and don't represent my best work. 
 
 

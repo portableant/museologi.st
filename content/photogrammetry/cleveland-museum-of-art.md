@@ -34,6 +34,14 @@ github_repo:
     license: CC-BY-NC-SA
     sketchfab: https://sketchfab.com/3d-models/portrait-of-a-man-9c148f09ec5e4b95835ef34e15f2acc0
 
+glb:
+  - file: /glb/cma/buddha.glb
+    title: "A head of the Buddha"
+  - file: /glb/cma/horwedja.glb
+    title: "Horwedja"
+  - file: /glb/cma/portrait_of_a_man.glb
+    title: "A Portait of a man (Roman)"
+  
 ---
 These 3D models were created at the Museums and the Web conference with Tom Flynn. We went to this conference to present on
 behalf of Sketchfab, to try and evangelise for their platform and how the British Museum had 

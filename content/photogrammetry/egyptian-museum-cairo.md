@@ -23,5 +23,5 @@ glb:
   - file: /glb/emc/garlanded_cartonnage_with_coffin_base.glb
     title: A garlanded cartonnage_with coffin base
 ---
-This collection of 3D scans was made during the second set of Fitzwilliam Museum collaborative work with the EMC.
+This collection of 3D scans was made during the second set of Fitzwilliam Museum collaborative work with the EMC. They were all scanned with a Sony A6000 or iPhone 13 and compiled in Agisoft when back in the UK. Some have been reprocessed since and all the models here are optimised for saving bandwidth costs.
 

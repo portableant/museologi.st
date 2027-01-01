@@ -37,13 +37,9 @@ tags:
   - guerrilla
   - museums
 ---
-This collection of scans was created for a collaboration with Soluis Heritage in 2017, when 
-they created an interactive reconstruction of the temple of Amaravati. These scans were meant to 
-have been created with an Artec structured light machine, but Amelia, our placement PhD student
-couldn't climb the ladder to capture the scans. 
+This collection of scans was created for a collaboration with Soluis Heritage in 2017, when  they created an interactive reconstruction of the temple of Amaravati. These scans were meant to have been created with an Artec structured light machine, but Amelia, our placement PhD student couldn't climb the ladder to capture the scans. 
 
-So, instead, I climbed the ladders and used photogrammetry to scan the large pieces and to rapidly scan the 
-smaller pieces.
+So, instead, I climbed the ladders and used photogrammetry to scan the large pieces and to rapidly scan the smaller pieces.
 
 ### The Models 
 
